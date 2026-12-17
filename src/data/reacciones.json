@@ -1,0 +1,469 @@
+[
+  {
+    "id": "vaporizacion",
+    "nombre": "Vaporización",
+    "elementos_requeridos": [
+      "Pyro",
+      "Hydro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo Pyro (Vaporización inversa 1.5x) o Hydro explosivo (Vaporización directa 2.0x)",
+      "slot_2": "Aplicador elemental fuera de campo del elemento opuesto (Hydro de alta frecuencia o Pyro constante)",
+      "slot_3": "Soporte / Buffer de reducción de resistencias o aumento de ATQ/Maestría Elemental (Anemo, Xilonen o Bennett)",
+      "slot_4": "Healer, Escudero o segundo Sub-DPS Hydro para Consonancia Agua medicinal"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "Maestría Elemental",
+      "ATQ %",
+      "Vida %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Escala de forma multiplicativa contra jefes de vida elevada, rompe escudos Pyro y Cryo con solvencia y aprovecha al máximo bonos de ATQ, Vida y daño elemental.",
+      "debilidades": "Falla frente a enemigos inmunes a Pyro o Hydro y pierde consistencia si se invierte el aura elemental sobre enemigos con auras elementales innatas."
+    }
+  },
+  {
+    "id": "derretido",
+    "nombre": "Derretido",
+    "elementos_requeridos": [
+      "Pyro",
+      "Cryo"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo Pyro (Derretido directo 2.0x) o Cryo (Derretido inverso 1.5x)",
+      "slot_2": "Aplicador fuera de campo Cryo constante (Citlalí, Rosaria, Kaeya) o Pyro continuo (Xiangling, Mavuika, Durin)",
+      "slot_3": "Soporte / Buffer de ATQ y reducción de resistencias (Bennett, Xilonen, Nicole o Anemo)",
+      "slot_4": "Escudero, segundo aplicador del elemento soporte o habilitador Dendro de Quemadura"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "Maestría Elemental",
+      "ATQ %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Ofrece el mayor techo de daño por impacto individual del juego (hasta 2.0x) y destroza escudos Cryo y Electro con rapidez.",
+      "debilidades": "Exige control estricto de rotaciones y aura elemental; el Derretido directo consume el aura Cryo muy rápido y resulta ineficaz ante inmunes a Pyro o Cryo."
+    }
+  },
+  {
+    "id": "sobreflorecimiento",
+    "nombre": "Sobreflorecimiento",
+    "elementos_requeridos": [
+      "Dendro",
+      "Hydro",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "Aplicador Dendro constante en campo o fuera de campo (Nahida, Alhacén, Viajero (Dendro))",
+      "slot_2": "Aplicador Hydro fuera de campo de alta frecuencia (Xingchiu, Yelan, Furina)",
+      "slot_3": "Detonador Electro de área regular equipado con Maestría Elemental máxima y nivel 90 (Kuki Shinobu, Shogun Raiden)",
+      "slot_4": "Slot flexible de segundo Dendro, segundo Hydro, Cryo o Control de masas"
+    },
+    "estadisticas_prioritarias": [
+      "Maestría Elemental",
+      "Recarga de Energía",
+      "Prob./Daño CRIT",
+      "Vida %"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Suelo de daño altísimo con inversión F2P mínima, proyectiles teledirigidos contra jefes móviles, ignora DEF y cubre simultáneamente escudos Hydro, Electro y Pyro.",
+      "debilidades": "Daño predominantemente monotarget frente a grandes oleadas dispersas; pierde eficacia contra enemigos inmunes o con alta resistencia a Dendro."
+    }
+  },
+  {
+    "id": "crepitar",
+    "nombre": "Crepitar",
+    "elementos_requeridos": [
+      "Dendro",
+      "Hydro",
+      "Pyro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "Aplicador Hydro en campo o fuera de campo capaz de apagar Quemadura accidental (Xingchiu, Kamisato Ayato, Neuvillette)",
+      "slot_2": "Aplicador Dendro constante (Nahida, Viajero (Dendro), Baizhu)",
+      "slot_3": "Detonador Pyro controlado con Maestría Elemental máxima y nivel 90 (Thoma, Viajero (Pyro), Dehya)",
+      "slot_4": "Healer o Escudero para mitigar el autodaño explosivo de los Núcleos Dendro"
+    },
+    "estadisticas_prioritarias": [
+      "Maestría Elemental",
+      "Recarga de Energía",
+      "Vida %"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Excelente daño Dendro en área contra grupos de enemigos, rompe escudos Cryo, Hydro y Pyro en un mismo equipo y destaca ante escudos de frecuencia de golpes.",
+      "debilidades": "Inflige autodaño constante al personaje activo y un exceso de aplicación Pyro desencadena Quemadura indeseada que detiene la generación de Núcleos Dendro."
+    }
+  },
+  {
+    "id": "florecimiento",
+    "nombre": "Florecimiento",
+    "elementos_requeridos": [
+      "Dendro",
+      "Hydro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "Habilitador de Núcleos Feraces o driver de campo (Nilou, Kaveh, Sangonomiya Kokomi)",
+      "slot_2": "Aplicador Dendro principal en área (Nahida, Viajero (Dendro), Collei)",
+      "slot_3": "Segundo aplicador Hydro o Dendro para saturar la creación de núcleos",
+      "slot_4": "Healer grupal de alta capacidad (Baizhu, Yaoyao, Bárbara, Sangonomiya Kokomi) para compensar el autodaño"
+    },
+    "estadisticas_prioritarias": [
+      "Maestría Elemental",
+      "Vida %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Dominio absoluto en escenarios multitarget densos (especialmente con Nilou), ignora DEF y destruye escudos Hydro y Pyro con facilidad.",
+      "debilidades": "Sin Nilou o Lauma los núcleos tardan 6 segundos en detonar y fallan contra objetivos muy ágiles; severamente limitado ante enemigos inmunes a Dendro o escudos Cryo."
+    }
+  },
+  {
+    "id": "aceleracion_intensificacion_propagacion",
+    "nombre": "Aceleración / Intensificación / Propagación",
+    "elementos_requeridos": [
+      "Dendro",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo Electro (Intensificación) o Dendro (Propagación) con ataques rápidos",
+      "slot_2": "Sub-DPS fuera de campo del elemento complementario (Fischl, Yae Miko, Nahida)",
+      "slot_3": "Soporte de reducción de resistencias o Maestría Elemental (Anemo con Sombra Verde Esmeralda, Xilonen o segundo Dendro)",
+      "slot_4": "Healer o Escudero que no limpie el aura de Aceleración (Baizhu, Yaoyao, Kirara, Zhongli, Kuki Shinobu)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "Maestría Elemental",
+      "ATQ %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Daño sostenido muy fluido sin depender de recargas extremas, contrarresta la invisibilidad de ASIMON y destruye escudos Hydro y Electro eficazmente.",
+      "debilidades": "Añadir Pyro desata Quemadura y rompe el aura de Aceleración; sufre frente a escudos Cryo o Geo si no lleva un slot especializado."
+    }
+  },
+  {
+    "id": "electrocargado",
+    "nombre": "Electrocargado",
+    "elementos_requeridos": [
+      "Hydro",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "Driver en campo Anemo o Hydro con ataques rápidos (Sacarosa, Ifá, Neuvillette, Sangonomiya Kokomi)",
+      "slot_2": "Aplicador Hydro constante fuera de campo (Xingchiu, Yelan, Furina)",
+      "slot_3": "Sub-DPS Electro fuera de campo de alta frecuencia (Fischl, Beidou, Ororon)",
+      "slot_4": "Soporte Anemo con doble Torbellino, segundo Electro batería o Healer/Escudero"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "Maestría Elemental",
+      "Recarga de Energía",
+      "ATQ %",
+      "Vida %"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Permite coexistencia de auras Hydro y Electro para dobles Torbellinos, interrumpe enemigos ligeros y contrarresta escudos Pyro y mecánicas específicas como Puñopato.",
+      "debilidades": "Su daño de reacción puro (2.0x) pierde eficacia frente a jefes monotarget muy resistentes a menos que se escale mediante Electrocargado Lunar o daño personal alto."
+    }
+  },
+  {
+    "id": "sobrecarga",
+    "nombre": "Sobrecarga",
+    "elementos_requeridos": [
+      "Pyro",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo Pyro o Electro (Arlecchino, Mavuika, Clorinde, Varesa, Shogun Raiden)",
+      "slot_2": "Soporte núcleo Chevreuse (reducción de RES 40% y bono de ATQ con bloqueo Pyro/Electro)",
+      "slot_3": "Sub-DPS fuera de campo del elemento complementario (Fischl, Xiangling, Durin, Ororon)",
+      "slot_4": "Soporte de ATQ o Escudero Pyro/Electro (Bennett, Iansán, Nicole, Thoma, Beidou)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Recarga de Energía",
+      "Vida %",
+      "Maestría Elemental"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Rompe escudos Geo y Cryo con daño explosivo pesado, destaca contra jefes inamovibles y alcanza techos altísimos con Chevreuse y el multiplicador 2.75x.",
+      "debilidades": "Empuja y dispersa a enemigos ligeros fuera del área de ataque y pierde potencia contra enemigos inmunes a Pyro o Electro."
+    }
+  },
+  {
+    "id": "congelacion",
+    "nombre": "Congelación",
+    "elementos_requeridos": [
+      "Hydro",
+      "Cryo"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo Cryo (Skirk, Kamisato Ayaka, Ganyu, Wriothesley, Lohen)",
+      "slot_2": "Aplicador Hydro constante o amplificador de daño (Furina, Vodyanitsa, Sangonomiya Kokomi, Xingchiu, Mona)",
+      "slot_3": "Soporte reductor de RES Cryo/Hydro y Healer (Escoffier, Anemo con Sombra Verde Esmeralda o Citlalí)",
+      "slot_4": "Segundo Cryo para Consonancia Hielo fragmentado, batería o buffer (Shenhe, Rosaria, Kaeya, Diona)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Recarga de Energía",
+      "Vida %"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Inmoviliza por completo a enemigos congelables, habilita el 40% de Prob. CRIT de Nómada del Invierno, desactiva a Autómata Fuentenigma - Máquina de control y frena a Ajedrez Guardapuertas.",
+      "debilidades": "La mayoría de los jefes no pueden congelarse (reduciendo bonos condicionales si no se usa Escoffier/Skirk) y los ataques pesados rompen el estado prematuramente."
+    }
+  },
+  {
+    "id": "torbellino",
+    "nombre": "Torbellino",
+    "elementos_requeridos": [
+      "Anemo",
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "Soporte o driver Anemo con 4 piezas de Sombra Verde Esmeralda (Kaedehara Kazuha, Sacarosa, Venti, Yumemizuki Mizuki)",
+      "slot_2": "DPS o aplicador elemental PHEC principal (Pyro, Hydro, Electro o Cryo)",
+      "slot_3": "Sub-DPS PHEC secundario para generar reacciones en cadena al propagar auras",
+      "slot_4": "Healer o Escudero compatible con el elemento principal"
+    },
+    "estadisticas_prioritarias": [
+      "Maestría Elemental",
+      "Recarga de Energía",
+      "ATQ %",
+      "Prob./Daño CRIT"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Reduce un 40% la RES elemental mediante Sombra Verde Esmeralda, agrupa oleadas y multiplica reacciones secundarias entre enemigos con distintos escudos elementales.",
+      "debilidades": "No reacciona con Dendro ni Geo y pierde valor en enemigos con aura elemental fija desfavorable que impide absorber el elemento del DPS."
+    }
+  },
+  {
+    "id": "cristalizacion",
+    "nombre": "Cristalización",
+    "elementos_requeridos": [
+      "Geo",
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS Geo que capitaliza fragmentos o resonancia (Navia, Arataki Itto, Noelle)",
+      "slot_2": "Segundo Geo para Consonancia Roca resistente y batería (Xilonen, Chiori, Albedo, Kachina, Zhongli)",
+      "slot_3": "Aplicador PHEC fuera de campo para generar fragmentos constantes (Furina, Bennett, Xiangling, Fischl)",
+      "slot_4": "Soporte PHEC de daño, ATQ o curación"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "DEF %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Aporta escudos continuos para activar Consonancia Geo (+15% daño y -20% RES Geo), recarga la munición de Navia y destruye pilares y escudos Geo sin esfuerzo.",
+      "debilidades": "La reacción base no inflige daño por sí misma (salvo conversión a Cristalización Lunar) y los escudos de fragmento tienen baja absorción sin Maestría Elemental."
+    }
+  },
+  {
+    "id": "quemadura",
+    "nombre": "Quemadura",
+    "elementos_requeridos": [
+      "Pyro",
+      "Dendro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS beneficiado por Quemadura continua (Kinich, Wriothesley, Ganyu o Mualani en Derretido/Vaporización)",
+      "slot_2": "Sub-DPS Dendro especialista en Quemadura (Émilie, Nahida, Collei)",
+      "slot_3": "Aplicador Pyro fuera de campo sostenido (Mavuika, Durin, Xiangling, Dehya, Thoma)",
+      "slot_4": "Soporte de ATQ, Healer o Escudero (Bennett, Iansán, Nicole, Zhongli)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Recarga de Energía",
+      "Maestría Elemental"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Frecuencia altísima de golpes Pyro ideal para romper Protecciones Vacuas (Cepa Abismática), sobrecalentar al Magmadragón Candente y mantener aura Pyro estable para Derretido inverso.",
+      "debilidades": "El daño propio de la reacción es bajo (0.25x), inflige daño Pyro al personaje activo cuerpo a cuerpo y resulta ineficaz ante enemigos con alta RES Pyro o Dendro."
+    }
+  },
+  {
+    "id": "superconductor",
+    "nombre": "Superconductor",
+    "elementos_requeridos": [
+      "Cryo",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS Físico en campo (Eula, Fréminet, Razor)",
+      "slot_2": "Aplicador Electro fuera de campo y batería (Fischl, Shogun Raiden, Kuki Shinobu)",
+      "slot_3": "Soporte Cryo de batería o daño físico (Mika, Rosaria, Shenhe, Diona)",
+      "slot_4": "Healer, Escudero o amplificador de daño (Furina, Zhongli, Bennett)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Reduce un 40% la RES Física durante 12 segundos y habilita el salto directo a Superconductor Estelar cuando se incluye un personaje con Cuña Estelar.",
+      "debilidades": "El daño Físico sufre severamente contra autómatas (70% RES Física) y escudos elementales pesados en los pisos superiores del Abismo."
+    }
+  },
+  {
+    "id": "rompehielo",
+    "nombre": "Rompehielo",
+    "elementos_requeridos": [
+      "Hydro",
+      "Cryo",
+      "Geo"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS de Mandoble o Ataque Descendente sobre objetivos congelados (Fréminet, Chongyun)",
+      "slot_2": "Aplicador Hydro fuera de campo constante (Xingchiu, Furina, Yelan)",
+      "slot_3": "Aplicador Cryo secundario o soporte de Superconductor para bajar RES Física (Fischl, Mika, Rosaria)",
+      "slot_4": "Healer o Escudero flexible"
+    },
+    "estadisticas_prioritarias": [
+      "Maestría Elemental",
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Multiplicador transformativo elevado (3.0x tras la versión 5.2) capaz de aprovechar la reducción de RES Física de Superconductor contra enemigos congelables.",
+      "debilidades": "Totalmente inviable contra jefes no congelables y elimina el estado Congelación y el bono de Prob. CRIT de Nómada del Invierno."
+    }
+  },
+  {
+    "id": "electrocargado_lunar",
+    "nombre": "Electrocargado Lunar",
+    "elementos_requeridos": [
+      "Hydro",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS o habilitador de Electrocargado Lunar con Presagio Lunar (Flins, Ineffa, Columbina)",
+      "slot_2": "Segundo personaje de Presagio Lunar para activar Resplandor Ascendente (Columbina, Ineffa, Aino, Jahoda)",
+      "slot_3": "Soporte sin Presagio Lunar con alta estadística base para aportar el bono de hasta +36% de daño Lunar (Furina, Kaedehara Kazuha, Sacarosa, Fischl)",
+      "slot_4": "Healer, Escudero o reductor de RES Electro/Hydro (Ineffa, Jahoda, Xilonen, Sangonomiya Kokomi)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Maestría Elemental",
+      "Vida %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Invoca nubes tormentosas que asestan golpes CRIT, ignora DEF, acelera x6 la ruptura de Velo Oscuro (Señor Nochescarcha) y destroza el escudo de Susurrador de Pesadillas y Puñopato.",
+      "debilidades": "Requiere obligatoriamente al menos un habilitador de 5★ (Ineffa, Flins o Columbina) y exige mantener rotaciones disciplinadas para sostener ambos elementos."
+    }
+  },
+  {
+    "id": "florecimiento_lunar",
+    "nombre": "Florecimiento Lunar",
+    "elementos_requeridos": [
+      "Dendro",
+      "Hydro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo consumidor de Rocío de la Espesura (Néfer) o habilitador principal (Lauma)",
+      "slot_2": "Aplicador Hydro con Presagio Lunar (Columbina, Aino) o Hydro de alta frecuencia (Furina, Nilou, Xingchiu)",
+      "slot_3": "Segundo Dendro de soporte y Maestría Elemental (Lauma, Nahida, Baizhu)",
+      "slot_4": "Healer o soporte sin Presagio Lunar que amplifique daño Lunar y reduzca RES Dendro"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "Maestría Elemental",
+      "Vida %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Permite golpes CRIT en el daño de Florecimiento Lunar directo, ignora DEF y contrarresta con enorme eficiencia las mecánicas de Nod Krai (Señor Nochescarcha, Cazador de los Páramos y Susurrador de Pesadillas).",
+      "debilidades": "La reacción no inflige daño extra por sí sola sin talentos consumidores de Rocío de la Espesura (Lauma, Néfer o Columbina) y depende de 5★ limitados."
+    }
+  },
+  {
+    "id": "cristalizacion_lunar",
+    "nombre": "Cristalización Lunar",
+    "elementos_requeridos": [
+      "Geo",
+      "Hydro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS Geo en campo de Cristalización Lunar (Zibai) o Geo escalado por DEF/ATQ (Navia, Noelle)",
+      "slot_2": "Aplicador Hydro constante con Presagio Lunar (Columbina, Aino) o Furina/Xingchiu",
+      "slot_3": "Soporte de Cristalización Lunar y reducción de RES Geo (Linnéa, Illuga)",
+      "slot_4": "Segundo Geo de refuerzo o escudo (Illuga, Gorou, Zhongli, Chiori)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "DEF %",
+      "Maestría Elemental",
+      "Vida %",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Convierte una reacción meramente defensiva en tres pilares lunares ofensivos con golpes CRIT que ignoran DEF, rompen escudos Geo y anulan protecciones lunares de Nod Krai.",
+      "debilidades": "Requiere obligatoriamente a Zibai, Linnéa o Columbina y depende de alta frecuencia de reacciones Geo + Hydro para detonar los pilares cada 3 activaciones."
+    }
+  },
+  {
+    "id": "superconductor_estelar",
+    "nombre": "Superconductor Estelar",
+    "elementos_requeridos": [
+      "Cryo",
+      "Electro"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo de Superconductor Estelar (Sandrone, Anastasia, Mitya, Viajero (Cryo), Wriothesley o Cyno)",
+      "slot_2": "Habilitador y amplificador fuera de campo con Cuña Estelar (Odette, Anastasia, Dánica o Viajero (Cryo))",
+      "slot_3": "Sub-DPS Electro o Cryo de alta frecuencia para cargar el Prisma Brilloestelar (Yae Miko, Dánica, Fischl)",
+      "slot_4": "Soporte de supervivencia y bonos estelares (Dánica, Aliosha, Valeri, Qiqi, Diona C6 o Nicole)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Maestría Elemental",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Arquetipo monotarget de referencia en la versión 7.3: genera un Campo Estrellapolar que bonifica Cryo y Electro, ignora DEF, asesta golpes CRIT y desactiva mecánicas de Snezhnaya (Anclamareas, Creación Derivada Inmortal, León Quimérico Alado, Reflejo Congelado).",
+      "debilidades": "Requiere al menos un habilitador de Destello Estelar (Viajero (Cryo) es la puerta F2P garantizada) y su daño no se beneficia de Bonos de Daño Elemental clásicos sino de ATQ, CRIT, ME y bonos de reacción."
+    }
+  },
+  {
+    "id": "torbellino_estelar",
+    "nombre": "Torbellino Estelar",
+    "elementos_requeridos": [
+      "Anemo",
+      "Cryo"
+    ],
+    "estructura_equipo_ideal": {
+      "slot_1": "DPS en campo de Torbellino Estelar (Vesna, Anastasia, Sandrone o Yumemizuki Mizuki)",
+      "slot_2": "Habilitador Cryo fuera de campo con Cuña Estelar (Anastasia, Odette o Viajero (Cryo))",
+      "slot_3": "Soporte reductor de RES Anemo/Cryo y potenciador de vórtices (Vodyanitsa, Faruzán C6 o Sacarosa)",
+      "slot_4": "Healer, Escudero o segundo Cryo estelar (Vodyanitsa, Diona C6, Qiqi)"
+    },
+    "estadisticas_prioritarias": [
+      "Prob./Daño CRIT",
+      "ATQ %",
+      "Maestría Elemental",
+      "Recarga de Energía"
+    ],
+    "fortalezas_y_debilidades": {
+      "fortalezas": "Domina escenarios multitarget al invocar vórtices brilloestelares que escalan hasta nivel 2 con múltiples Torbellinos, asestan golpes CRIT ignorando DEF y anulan la curación e inmunidades de enemigos de Snezhnaya.",
+      "debilidades": "Un exceso de aplicación Hydro (como descuidar la rotación de Vodyanitsa) puede interferir en los disparadores de Torbellino Cryo; requiere al menos un habilitador de Destello Estelar."
+    }
+  }
+]

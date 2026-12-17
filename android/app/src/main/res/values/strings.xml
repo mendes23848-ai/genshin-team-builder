@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Armador Teyvat</string>
+    <string name="title_activity_main">Armador Teyvat</string>
+    <string name="package_name">com.genshin.armadorequipos</string>
+    <string name="custom_url_scheme">com.genshin.armadorequipos</string>
+</resources>

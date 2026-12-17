@@ -1,0 +1,3854 @@
+[
+  {
+    "id": "viajero_anemo",
+    "nombre": "Viajero (Anemo)",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Soporte / Buffer",
+      "Control de masas",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Reducción de resistencias",
+      "Control de masas ligero",
+      "Rompe escudos elementales con Torbellino"
+    ],
+    "arquetipos": [
+      "Torbellino",
+      "Electrocargado",
+      "Vaporización"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "lynette",
+      "sayu"
+    ]
+  },
+  {
+    "id": "jean",
+    "nombre": "Jean",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer",
+      "Control de masas",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Reducción de resistencias",
+      "Limpieza elemental",
+      "Sinergia Furina"
+    ],
+    "arquetipos": [
+      "Torbellino",
+      "Vaporización",
+      "Congelación",
+      "Hipercarry Anemo"
+    ],
+    "reemplazos_f2p": [
+      "sayu",
+      "jahoda",
+      "ifa"
+    ]
+  },
+  {
+    "id": "venti",
+    "nombre": "Venti",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Arco",
+    "roles": [
+      "Control de masas",
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Batería"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Agrupación extrema",
+      "Reducción de resistencias",
+      "Derriba enemigos voladores",
+      "Taumaturgia / Aquelarre",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Torbellino",
+      "Congelación",
+      "Electrocargado",
+      "Hipercarry Anemo",
+      "Taumaturgia / Aquelarre"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "lynette",
+      "faruzan"
+    ]
+  },
+  {
+    "id": "sacarosa",
+    "nombre": "Sacarosa",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "Soporte / Buffer",
+      "Control de masas",
+      "Aplicador elemental",
+      "Batería",
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aumento de Maestría Elemental",
+      "Reducción de resistencias",
+      "Taumaturgia / Aquelarre",
+      "Driver de reacciones"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Electrocargado",
+      "Torbellino",
+      "Aceleración / Intensificación / Propagación",
+      "Torbellino Estelar",
+      "Electrocargado Lunar"
+    ],
+    "reemplazos_f2p": [
+      "lynette",
+      "shikanoin_heizou",
+      "lan_yan"
+    ]
+  },
+  {
+    "id": "xiao",
+    "nombre": "Xiao",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Ataque Descendente",
+      "Rompe escudos Geo",
+      "Daño en área sostenido"
+    ],
+    "arquetipos": [
+      "Hipercarry Anemo"
+    ],
+    "reemplazos_f2p": [
+      "shikanoin_heizou",
+      "gaming",
+      "ifa"
+    ]
+  },
+  {
+    "id": "kaedehara_kazuha",
+    "nombre": "Kaedehara Kazuha",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Soporte / Buffer",
+      "Control de masas",
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Reducción de resistencias",
+      "Aumento de Bono de Daño Elemental",
+      "Agrupación frecuente",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Congelación",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación",
+      "Mono Pyro",
+      "Torbellino"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "lynette",
+      "lan_yan"
+    ]
+  },
+  {
+    "id": "sayu",
+    "nombre": "Sayu",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Mandoble",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Reducción de resistencias",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Torbellino",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "reemplazos_f2p": [
+      "jahoda",
+      "ifa",
+      "lan_yan"
+    ]
+  },
+  {
+    "id": "shikanoin_heizou",
+    "nombre": "Shikanoin Heizou",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Reducción de resistencias",
+      "Driver de reacciones",
+      "Aumento de Maestría Elemental"
+    ],
+    "arquetipos": [
+      "Electrocargado",
+      "Torbellino",
+      "Vaporización",
+      "Hipercarry Anemo"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "ifa",
+      "lynette"
+    ]
+  },
+  {
+    "id": "trotamundos",
+    "nombre": "Trotamundos",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Combate aéreo",
+      "Derriba enemigos voladores",
+      "Ataque Normal sostenido"
+    ],
+    "arquetipos": [
+      "Hipercarry Anemo",
+      "Torbellino",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "shikanoin_heizou",
+      "ifa",
+      "sacarosa"
+    ]
+  },
+  {
+    "id": "faruzan",
+    "nombre": "Faruzán",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Arco",
+    "roles": [
+      "Soporte / Buffer",
+      "Batería",
+      "Control de masas",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Reducción de RES Anemo",
+      "Aumento de Bono de Daño Anemo",
+      "Derriba enemigos voladores",
+      "Batería Anemo C6"
+    ],
+    "arquetipos": [
+      "Hipercarry Anemo",
+      "Torbellino Estelar"
+    ],
+    "reemplazos_f2p": [
+      "prune",
+      "lynette",
+      "sacarosa"
+    ]
+  },
+  {
+    "id": "lynette",
+    "nombre": "Lynette",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo",
+      "Control de masas"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Energía Ousía",
+      "Reducción de resistencias",
+      "Aumento de ATQ",
+      "Provocación"
+    ],
+    "arquetipos": [
+      "Torbellino",
+      "Vaporización",
+      "Congelación",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "lan_yan",
+      "sayu"
+    ]
+  },
+  {
+    "id": "xianyun",
+    "nombre": "Xianyun",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Habilitador de Ataques Descendentes",
+      "Reducción de resistencias",
+      "Sinergia Furina",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Hipercarry Anemo",
+      "Torbellino"
+    ],
+    "reemplazos_f2p": [
+      "sayu",
+      "jahoda",
+      "sacarosa"
+    ]
+  },
+  {
+    "id": "chasca",
+    "nombre": "Chasca",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Combate aéreo",
+      "Derriba enemigos voladores",
+      "Daño multielemental PHEC",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Electrocargado",
+      "Sobrecarga",
+      "Torbellino"
+    ],
+    "reemplazos_f2p": [
+      "ifa",
+      "shikanoin_heizou",
+      "sacarosa"
+    ]
+  },
+  {
+    "id": "lan_yan",
+    "nombre": "Lan Yan",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "Escudero",
+      "Soporte / Buffer",
+      "Control de masas"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Escudo absorbente elemental",
+      "Reducción de resistencias",
+      "Aumento de Maestría Elemental C4",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación",
+      "Torbellino"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "sayu",
+      "lynette"
+    ]
+  },
+  {
+    "id": "yumemizuki_mizuki",
+    "nombre": "Yumemizuki Mizuki",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Healer",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Sinergia Destello Estelar",
+      "Aumento de daño de Torbellino",
+      "Reducción de resistencias",
+      "Curación de campo"
+    ],
+    "arquetipos": [
+      "Torbellino Estelar",
+      "Torbellino",
+      "Electrocargado",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "ifa",
+      "sayu"
+    ]
+  },
+  {
+    "id": "ifa",
+    "nombre": "Ifá",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Healer",
+      "Aplicador elemental",
+      "Control de masas"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Curación grupal",
+      "Combate aéreo",
+      "Aumento de Torbellino y Electrocargado",
+      "Reducción de resistencias"
+    ],
+    "arquetipos": [
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Torbellino"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "sayu",
+      "shikanoin_heizou"
+    ]
+  },
+  {
+    "id": "jahoda",
+    "nombre": "Jahoda",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Arco",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Presagio Lunar",
+      "Aumento de Maestría Elemental",
+      "Reducción de resistencias",
+      "Derriba enemigos voladores",
+      "Bono CRIT Presagio Lunar C6"
+    ],
+    "arquetipos": [
+      "Electrocargado Lunar",
+      "Florecimiento Lunar",
+      "Cristalización Lunar",
+      "Torbellino"
+    ],
+    "reemplazos_f2p": [
+      "sayu",
+      "sacarosa",
+      "ifa"
+    ]
+  },
+  {
+    "id": "varka",
+    "nombre": "Varka",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Infusión elemental dual",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Taumaturgia / Aquelarre",
+      "Torbellino",
+      "Hipercarry Anemo",
+      "Vaporización"
+    ],
+    "reemplazos_f2p": [
+      "shikanoin_heizou",
+      "razor",
+      "gaming"
+    ]
+  },
+  {
+    "id": "prune",
+    "nombre": "Prune",
+    "rareza": 4,
+    "elemento": "Anemo",
+    "arma": "Catalizador",
+    "roles": [
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Aumento de Bono de Daño grupal",
+      "Reducción de resistencias",
+      "Aumento de ATQ"
+    ],
+    "arquetipos": [
+      "Taumaturgia / Aquelarre",
+      "Torbellino",
+      "Hipercarry Anemo",
+      "Derretido"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "faruzan",
+      "lynette"
+    ]
+  },
+  {
+    "id": "vesna",
+    "nombre": "Vesna",
+    "rareza": 5,
+    "elemento": "Anemo",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Daño directo Torbellino Estelar",
+      "Movilidad aérea"
+    ],
+    "arquetipos": [
+      "Torbellino Estelar",
+      "Torbellino",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "sacarosa",
+      "shikanoin_heizou",
+      "ifa"
+    ]
+  },
+  {
+    "id": "kaeya",
+    "nombre": "Kaeya",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Batería"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Generación rápida de partículas Cryo"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Derretido",
+      "Superconductor",
+      "Superconductor Estelar"
+    ],
+    "reemplazos_f2p": [
+      "rosaria",
+      "chongyun",
+      "laila"
+    ]
+  },
+  {
+    "id": "chongyun",
+    "nombre": "Chongyun",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Mandoble",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Infusión Cryo cuerpo a cuerpo",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Rompe pilares Geo",
+      "Reducción de TdE C2"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Congelación",
+      "Rompehielo"
+    ],
+    "reemplazos_f2p": [
+      "kaeya",
+      "rosaria",
+      "freminet"
+    ]
+  },
+  {
+    "id": "qiqi",
+    "nombre": "Qiqi",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Healer",
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Sinergia Destello Estelar",
+      "Aumento de daño Destello Estelar",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Congelación",
+      "Superconductor"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "charlotte",
+      "mika"
+    ]
+  },
+  {
+    "id": "diona",
+    "nombre": "Diona",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Arco",
+    "roles": [
+      "Escudero",
+      "Healer",
+      "Batería",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Aumento de Maestría Elemental C6",
+      "Sinergia Destello Estelar",
+      "Derriba enemigos voladores",
+      "Batería Cryo",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Derretido",
+      "Superconductor Estelar",
+      "Torbellino Estelar"
+    ],
+    "reemplazos_f2p": [
+      "laila",
+      "charlotte",
+      "mika"
+    ]
+  },
+  {
+    "id": "ganyu",
+    "nombre": "Ganyu",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Daño Cryo en área",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Provocación"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Congelación",
+      "Mono Cryo"
+    ],
+    "reemplazos_f2p": [
+      "rosaria",
+      "kaeya",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "rosaria",
+    "nombre": "Rosaria",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Lanza",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Batería",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aumento de Prob. CRIT",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Reducción de RES Física C6"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Congelación",
+      "Superconductor",
+      "Mono Cryo"
+    ],
+    "reemplazos_f2p": [
+      "kaeya",
+      "laila",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "eula",
+    "nombre": "Eula",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Daño Físico explosivo",
+      "Reducción de RES Física y Cryo",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Superconductor",
+      "Daño Físico",
+      "Superconductor Estelar"
+    ],
+    "reemplazos_f2p": [
+      "freminet",
+      "razor",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "kamisato_ayaka",
+    "nombre": "Kamisato Ayaka",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Daño Cryo explosivo",
+      "Infusión Cryo constante"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Mono Cryo"
+    ],
+    "reemplazos_f2p": [
+      "kaeya",
+      "rosaria",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "aloy",
+    "nombre": "Aloy",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Arco",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Rompe escudos Electro",
+      "Definitiva de bajo coste"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "rosaria",
+      "kaeya"
+    ]
+  },
+  {
+    "id": "shenhe",
+    "nombre": "Shenhe",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Aumento de daño base Cryo",
+      "Reducción de RES Cryo y Física",
+      "Bono de daño elemental Cryo"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Mono Cryo",
+      "Derretido"
+    ],
+    "reemplazos_f2p": [
+      "rosaria",
+      "kaeya",
+      "mika"
+    ]
+  },
+  {
+    "id": "laila",
+    "nombre": "Laila",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Escudero",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Escudo de alta absorción",
+      "Aplicación Cryo constante fuera de campo",
+      "Rompe escudos Electro",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Derretido",
+      "Mono Cryo"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "rosaria",
+      "kaeya"
+    ]
+  },
+  {
+    "id": "mika",
+    "nombre": "Mika",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Lanza",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Curación grupal",
+      "Aumento de Vel. de Ataque",
+      "Aumento de Daño Físico",
+      "Sinergia Furina"
+    ],
+    "arquetipos": [
+      "Superconductor",
+      "Daño Físico",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "charlotte",
+      "diona",
+      "rosaria"
+    ]
+  },
+  {
+    "id": "freminet",
+    "nombre": "Fréminet",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Energía Pneuma",
+      "Rompe pilares Geo",
+      "Sinergia Rompehielo",
+      "Daño Físico y Cryo"
+    ],
+    "arquetipos": [
+      "Rompehielo",
+      "Superconductor",
+      "Daño Físico",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "razor",
+      "chongyun",
+      "kaeya"
+    ]
+  },
+  {
+    "id": "wriothesley",
+    "nombre": "Wriothesley",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Energía Ousía",
+      "Sinergia Destello Estelar",
+      "Autocuración",
+      "Rompe escudos Electro",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Derretido",
+      "Congelación",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "kaeya",
+      "rosaria",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "charlotte",
+    "nombre": "Charlotte",
+    "rareza": 4,
+    "elemento": "Cryo",
+    "arma": "Catalizador",
+    "roles": [
+      "Healer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Energía Pneuma",
+      "Curación grupal",
+      "Sinergia Furina",
+      "Rompe escudos Electro",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Derretido",
+      "Superconductor Estelar"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "mika",
+      "laila"
+    ]
+  },
+  {
+    "id": "citlali",
+    "nombre": "Citlalí",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Catalizador",
+    "roles": [
+      "Escudero",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Reducción de RES Pyro e Hydro",
+      "Paraliza reflejos de Asceta Espiritista",
+      "Rompe escudos Electro",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Congelación",
+      "Vaporización"
+    ],
+    "reemplazos_f2p": [
+      "laila",
+      "diona",
+      "rosaria"
+    ]
+  },
+  {
+    "id": "escoffier",
+    "nombre": "Escoffier",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Lanza",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Healer",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Energía Ousía",
+      "Curación grupal",
+      "Reducción de RES Cryo e Hydro hasta 55%",
+      "Sinergia Furina",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Mono Cryo",
+      "Derretido"
+    ],
+    "reemplazos_f2p": [
+      "charlotte",
+      "rosaria",
+      "diona"
+    ]
+  },
+  {
+    "id": "skirk",
+    "nombre": "Skirk",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Restricción elemental Hydro/Cryo",
+      "Sin coste de Energía Elemental",
+      "Daño Cryo explosivo y sostenido",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Mono Cryo"
+    ],
+    "reemplazos_f2p": [
+      "kaeya",
+      "rosaria",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "lohen",
+    "nombre": "Lohen",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Driver Cryo para Sub-DPS",
+      "Aumento de ATQ grupal",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Taumaturgia / Aquelarre",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "kaeya",
+      "rosaria",
+      "chongyun"
+    ]
+  },
+  {
+    "id": "sandrone",
+    "nombre": "Sandrone",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Daño directo Superconductor Estelar y Torbellino Estelar",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "freminet",
+      "chongyun",
+      "rosaria"
+    ]
+  },
+  {
+    "id": "odette",
+    "nombre": "Odette",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Aumento de daño base Destello Estelar",
+      "Aplicación Cryo constante fuera de campo",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Superconductor"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "kaeya",
+      "rosaria"
+    ]
+  },
+  {
+    "id": "viajero_cryo",
+    "nombre": "Viajero (Cryo)",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Aumento de daño base Destello Estelar",
+      "Aumento de Maestría Elemental C2",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Torbellino Estelar"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "kaeya",
+      "rosaria"
+    ]
+  },
+  {
+    "id": "anastasia",
+    "nombre": "Anastasia",
+    "rareza": 5,
+    "elemento": "Cryo",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Potenciador supremo de Superconductor Estelar y Torbellino Estelar",
+      "Aumento de Daño CRIT grupal",
+      "Derriba enemigos voladores",
+      "Rompe escudos Electro",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Congelación",
+      "Derretido"
+    ],
+    "reemplazos_f2p": [
+      "diona",
+      "rosaria",
+      "kaeya"
+    ]
+  },
+  {
+    "id": "viajero_dendro",
+    "nombre": "Viajero (Dendro)",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Dendro en área amplia",
+      "Aumento de Maestría Elemental",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Sobreflorecimiento",
+      "Florecimiento",
+      "Crepitar",
+      "Aceleración / Intensificación / Propagación",
+      "Florecimiento Lunar"
+    ],
+    "reemplazos_f2p": [
+      "collei",
+      "yaoyao",
+      "kirara"
+    ]
+  },
+  {
+    "id": "collei",
+    "nombre": "Collei",
+    "rareza": 4,
+    "elemento": "Dendro",
+    "arma": "Arco",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Aplicación Dendro rápida inicial"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "yaoyao",
+      "kirara",
+      "kaveh"
+    ]
+  },
+  {
+    "id": "tignari",
+    "nombre": "Tignari",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Daño rápido cambio-veloz",
+      "Provocación",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento"
+    ],
+    "reemplazos_f2p": [
+      "collei",
+      "kaveh",
+      "yaoyao"
+    ]
+  },
+  {
+    "id": "nahida",
+    "nombre": "Nahida",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Catalizador",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental",
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Dendro 1.5U sostenida",
+      "Aumento de Maestría Elemental hasta 250",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Vínculo multienemigo"
+    ],
+    "arquetipos": [
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Florecimiento",
+      "Crepitar",
+      "Florecimiento Lunar",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "collei",
+      "yaoyao",
+      "kirara"
+    ]
+  },
+  {
+    "id": "yaoyao",
+    "nombre": "Yaoyao",
+    "rareza": 4,
+    "elemento": "Dendro",
+    "arma": "Lanza",
+    "roles": [
+      "Healer",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Resistencia al daño Dendro"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Crepitar",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "kirara",
+      "collei",
+      "kaveh"
+    ]
+  },
+  {
+    "id": "alhacen",
+    "nombre": "Alhacén",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Dendro continua en campo",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Daño sostenido en área"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Florecimiento"
+    ],
+    "reemplazos_f2p": [
+      "kaveh",
+      "collei",
+      "yaoyao"
+    ]
+  },
+  {
+    "id": "baizhu",
+    "nombre": "Baizhu",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Catalizador",
+    "roles": [
+      "Healer",
+      "Escudero",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal instantánea",
+      "Aumento de reacciones Dendro",
+      "Resistencia a la interrupción",
+      "Sinergia Furina",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Sobreflorecimiento",
+      "Florecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Crepitar",
+      "Florecimiento Lunar"
+    ],
+    "reemplazos_f2p": [
+      "yaoyao",
+      "kirara",
+      "collei"
+    ]
+  },
+  {
+    "id": "kaveh",
+    "nombre": "Kaveh",
+    "rareza": 4,
+    "elemento": "Dendro",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Detonación inmediata de Núcleos Dendro",
+      "Autocuración con Florecimiento",
+      "Rompe pilares Geo",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Sobreflorecimiento"
+    ],
+    "reemplazos_f2p": [
+      "yaoyao",
+      "collei",
+      "kirara"
+    ]
+  },
+  {
+    "id": "kirara",
+    "nombre": "Kirara",
+    "rareza": 4,
+    "elemento": "Dendro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Escudero",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Escudo Dendro acumulable",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro",
+      "Bono de daño elemental C6"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "yaoyao",
+      "collei",
+      "kaveh"
+    ]
+  },
+  {
+    "id": "emilie",
+    "nombre": "Émilie",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Lanza",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Energía Pneuma",
+      "Daño elevado fuera de campo con Quemadura",
+      "Reducción de daño propio por Quemadura",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Quemadura",
+      "Derretido",
+      "Vaporización"
+    ],
+    "reemplazos_f2p": [
+      "collei",
+      "yaoyao",
+      "kirara"
+    ]
+  },
+  {
+    "id": "kinich",
+    "nombre": "Kinich",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Daño explosivo con Quemadura y Crepitar",
+      "Rompe escudos Hydro",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Quemadura",
+      "Crepitar"
+    ],
+    "reemplazos_f2p": [
+      "kaveh",
+      "collei",
+      "yaoyao"
+    ]
+  },
+  {
+    "id": "lauma",
+    "nombre": "Lauma",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Catalizador",
+    "roles": [
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Reducción de RES Dendro e Hydro",
+      "Habilita golpes CRIT en Florecimiento",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Florecimiento Lunar",
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Crepitar"
+    ],
+    "reemplazos_f2p": [
+      "collei",
+      "yaoyao",
+      "kirara"
+    ]
+  },
+  {
+    "id": "nefer",
+    "nombre": "Néfer",
+    "rareza": 5,
+    "elemento": "Dendro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Daño directo Florecimiento Lunar",
+      "Rompe escudos Hydro",
+      "Rompe escudos Electro"
+    ],
+    "arquetipos": [
+      "Florecimiento Lunar",
+      "Florecimiento"
+    ],
+    "reemplazos_f2p": [
+      "kaveh",
+      "collei",
+      "yaoyao"
+    ]
+  },
+  {
+    "id": "lisa",
+    "nombre": "Lisa",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Catalizador",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Reducción de DEF en 15%",
+      "Rompe escudos Hydro",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobrecarga",
+      "Electrocargado",
+      "Sobreflorecimiento"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "beidou",
+      "kuki_shinobu"
+    ]
+  },
+  {
+    "id": "razor",
+    "nombre": "Razor",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo",
+      "Híbrido Electro y Físico"
+    ],
+    "arquetipos": [
+      "Sobrecarga",
+      "Taumaturgia / Aquelarre",
+      "Superconductor",
+      "Daño Físico",
+      "Crepitar"
+    ],
+    "reemplazos_f2p": [
+      "beidou",
+      "sethos",
+      "fischl"
+    ]
+  },
+  {
+    "id": "beidou",
+    "nombre": "Beidou",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Mandoble",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Escudero",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Reducción de daño y resistencia a la interrupción",
+      "Sinergia Destello Estelar",
+      "Reducción de RES Electro y Cryo C6",
+      "Rompe pilares Geo",
+      "Daño multitarget"
+    ],
+    "arquetipos": [
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación",
+      "Sobrecarga",
+      "Superconductor Estelar",
+      "Electrocargado Lunar"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "ororon",
+      "valeri"
+    ]
+  },
+  {
+    "id": "fischl",
+    "nombre": "Fischl",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Arco",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Batería",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Taumaturgia / Aquelarre",
+      "Batería Electro constante",
+      "Aumento de ATQ/ME en Taumaturgia",
+      "Rompe escudos Hydro"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Electrocargado",
+      "Sobrecarga",
+      "Electrocargado Lunar",
+      "Superconductor Estelar"
+    ],
+    "reemplazos_f2p": [
+      "ororon",
+      "beidou",
+      "kuki_shinobu"
+    ]
+  },
+  {
+    "id": "keching",
+    "nombre": "Keching",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Electro rapidísima",
+      "Ataques rápidos para activar Fischl A4",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Electrocargado",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "sethos",
+      "razor",
+      "fischl"
+    ]
+  },
+  {
+    "id": "viajero_electro",
+    "nombre": "Viajero (Electro)",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Batería",
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Recarga de Energía fija a aliados",
+      "Aumento de Recarga de Energía",
+      "Reducción de RES Electro C2"
+    ],
+    "arquetipos": [
+      "Electrocargado",
+      "Sobrecarga",
+      "Superconductor"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "dori",
+      "kuki_shinobu"
+    ]
+  },
+  {
+    "id": "shogun_raiden",
+    "nombre": "Shogun Raiden",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo",
+      "Batería",
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Batería universal grupal",
+      "Detonador Sobreflorecimiento a distancia",
+      "Aumento de daño de Habilidad Definitiva",
+      "Resistencia a la interrupción"
+    ],
+    "arquetipos": [
+      "Sobreflorecimiento",
+      "Sobrecarga",
+      "Vaporización",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "kuki_shinobu",
+      "beidou"
+    ]
+  },
+  {
+    "id": "kujou_sara",
+    "nombre": "Kujou Sara",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Arco",
+    "roles": [
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Aumento de ATQ",
+      "Aumento de Daño CRIT Electro C6",
+      "Derriba enemigos voladores"
+    ],
+    "arquetipos": [
+      "Sobrecarga",
+      "Aceleración / Intensificación / Propagación",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "iansan",
+      "fischl",
+      "lisa"
+    ]
+  },
+  {
+    "id": "yae_miko",
+    "nombre": "Yae Miko",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Catalizador",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Sinergia Destello Estelar",
+      "Daño directo Superconductor Estelar fuera de campo",
+      "Torretas Electro persistentes",
+      "Ataca objetivos aéreos"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Aceleración / Intensificación / Propagación",
+      "Sobrecarga",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "beidou",
+      "ororon"
+    ]
+  },
+  {
+    "id": "kuki_shinobu",
+    "nombre": "Kuki Shinobu",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Healer",
+      "Aplicador elemental",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Detonador Sobreflorecimiento óptimo",
+      "Curación continua fuera de campo",
+      "Sin coste de energía para aplicar Electro"
+    ],
+    "arquetipos": [
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Electrocargado",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "dori",
+      "fischl",
+      "aliosha"
+    ]
+  },
+  {
+    "id": "dori",
+    "nombre": "Dori",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Mandoble",
+    "roles": [
+      "Healer",
+      "Batería",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Recarga de Energía al personaje activo",
+      "Rompe pilares Geo",
+      "Curación grupal C6",
+      "Detonador Sobreflorecimiento"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "kuki_shinobu",
+      "aliosha",
+      "fischl"
+    ]
+  },
+  {
+    "id": "cyno",
+    "nombre": "Cyno",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Sinergia Destello Estelar",
+      "Daño directo Superconductor Estelar",
+      "Rotaciones prolongadas en campo"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "reemplazos_f2p": [
+      "razor",
+      "sethos",
+      "beidou"
+    ]
+  },
+  {
+    "id": "clorinde",
+    "nombre": "Clorinde",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Energía Ousía",
+      "Pacto Vital con autocuración",
+      "Alta frecuencia de golpes Electro"
+    ],
+    "arquetipos": [
+      "Sobrecarga",
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "sethos",
+      "fischl",
+      "beidou"
+    ]
+  },
+  {
+    "id": "sethos",
+    "nombre": "Sethos",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Escalado con Maestría Elemental",
+      "Disparo perforante rápido"
+    ],
+    "arquetipos": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "razor",
+      "beidou"
+    ]
+  },
+  {
+    "id": "ororon",
+    "nombre": "Ororon",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Arco",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Derriba enemigos voladores",
+      "Paraliza reflejos de Asceta Espiritista",
+      "Provocación",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Sobrecarga",
+      "Crepitar"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "beidou",
+      "iansan"
+    ]
+  },
+  {
+    "id": "varesa",
+    "nombre": "Varesa",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Ataque Descendente Electro",
+      "Rompe escudos Geo",
+      "Movilidad rápida"
+    ],
+    "arquetipos": [
+      "Sobrecarga",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "reemplazos_f2p": [
+      "sethos",
+      "razor",
+      "fischl"
+    ]
+  },
+  {
+    "id": "iansan",
+    "nombre": "Iansán",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Healer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Aumento masivo de ATQ móvil",
+      "Bono de daño elemental con Pergamino del Héroe",
+      "Curación al personaje activo"
+    ],
+    "arquetipos": [
+      "Sobrecarga",
+      "Quemadura",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "reemplazos_f2p": [
+      "kujou_sara",
+      "fischl",
+      "aliosha"
+    ]
+  },
+  {
+    "id": "ineffa",
+    "nombre": "Ineffa",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Lanza",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Escudero",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Escudo lumibarrera",
+      "Aumento de daño base Electrocargado Lunar"
+    ],
+    "arquetipos": [
+      "Electrocargado Lunar",
+      "Electrocargado",
+      "Sobreflorecimiento"
+    ],
+    "reemplazos_f2p": [
+      "beidou",
+      "fischl",
+      "ororon"
+    ]
+  },
+  {
+    "id": "flins",
+    "nombre": "Flins",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Daño directo Electrocargado Lunar",
+      "Infusión Electro"
+    ],
+    "arquetipos": [
+      "Electrocargado Lunar",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "beidou",
+      "fischl",
+      "sethos"
+    ]
+  },
+  {
+    "id": "aliosha",
+    "nombre": "Aliosha",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Healer",
+      "Aplicador elemental",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Sinergia Destello Estelar",
+      "Aumento de ATQ y Superconductor Estelar",
+      "Aumento de Maestría Elemental C6",
+      "Curación de campo"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Electrocargado",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "kuki_shinobu",
+      "dori",
+      "valeri"
+    ]
+  },
+  {
+    "id": "mitya",
+    "nombre": "Mitya",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Campo estrellapolar móvil",
+      "Daño directo Superconductor Estelar",
+      "Escalado con Maestría Elemental"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Electrocargado",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "reemplazos_f2p": [
+      "fischl",
+      "beidou",
+      "valeri"
+    ]
+  },
+  {
+    "id": "valeri",
+    "nombre": "Valeri",
+    "rareza": 4,
+    "elemento": "Electro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Escudero",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Sinergia Destello Estelar",
+      "Escudo Electro",
+      "Aumento de daño Electro y Superconductor Estelar"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "beidou",
+      "aliosha",
+      "fischl"
+    ]
+  },
+  {
+    "id": "danica",
+    "nombre": "Dánica",
+    "rareza": 5,
+    "elemento": "Electro",
+    "arma": "Mandoble",
+    "roles": [
+      "Soporte / Buffer",
+      "Escudero",
+      "Sub-DPS fuera de campo",
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Habilitador Destello Estelar",
+      "Escudo real escalado por ATQ",
+      "Reducción de RES Electro",
+      "Aumento de ATQ grupal",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Superconductor Estelar",
+      "Electrocargado",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "valeri",
+      "beidou",
+      "aliosha"
+    ]
+  },
+  {
+    "id": "viajero_geo",
+    "nombre": "Viajero (Geo)",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Batería",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Creaciones Geo",
+      "Escalada vertical",
+      "Rompe pilares Geo",
+      "Aumento de Prob. CRIT 10%"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización"
+    ],
+    "reemplazos_f2p": [
+      "kachina",
+      "ningguang",
+      "illuga"
+    ]
+  },
+  {
+    "id": "noelle",
+    "nombre": "Noelle",
+    "rareza": 4,
+    "elemento": "Geo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo",
+      "Escudero",
+      "Healer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo",
+      "Sinergia Furina"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización",
+      "Cristalización Lunar"
+    ],
+    "reemplazos_f2p": [
+      "ningguang",
+      "kachina",
+      "yun_jin"
+    ]
+  },
+  {
+    "id": "ningguang",
+    "nombre": "Ningguang",
+    "rareza": 4,
+    "elemento": "Geo",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Batería"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Rompe pilares Geo",
+      "Rompe escudos Geo",
+      "Derriba objetivos flotantes",
+      "Bono de Daño Geo 12%"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización",
+      "Cristalización Lunar"
+    ],
+    "reemplazos_f2p": [
+      "noelle",
+      "kachina",
+      "illuga"
+    ]
+  },
+  {
+    "id": "zhongli",
+    "nombre": "Zhongli",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Lanza",
+    "roles": [
+      "Escudero",
+      "Soporte / Buffer",
+      "Control de masas"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Escudo más resistente del juego",
+      "Reducción universal de resistencias 20%",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo",
+      "Petrificación",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización",
+      "Cristalización Lunar",
+      "Vaporización",
+      "Aceleración / Intensificación / Propagación",
+      "Hipercarry Anemo"
+    ],
+    "reemplazos_f2p": [
+      "noelle",
+      "laila",
+      "diona"
+    ]
+  },
+  {
+    "id": "albedo",
+    "nombre": "Albedo",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Flor isotoma plateada indestructible",
+      "Aumento de Maestría Elemental 125",
+      "Aumento de daño grupal y Taumaturgia",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Taumaturgia / Aquelarre",
+      "Cristalización",
+      "Cristalización Lunar"
+    ],
+    "reemplazos_f2p": [
+      "kachina",
+      "ningguang",
+      "illuga"
+    ]
+  },
+  {
+    "id": "arataki_itto",
+    "nombre": "Arataki Itto",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Rompe pilares Geo",
+      "Rompe escudos Geo",
+      "Daño Geo sostenido escalado por DEF"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización"
+    ],
+    "reemplazos_f2p": [
+      "noelle",
+      "ningguang",
+      "kachina"
+    ]
+  },
+  {
+    "id": "gorou",
+    "nombre": "Gorou",
+    "rareza": 4,
+    "elemento": "Geo",
+    "arma": "Arco",
+    "roles": [
+      "Soporte / Buffer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Aumento de DEF y Bono Geo",
+      "Aumento de Daño CRIT Geo C6",
+      "Derriba enemigos voladores",
+      "Curación ligera C4"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización Lunar"
+    ],
+    "reemplazos_f2p": [
+      "illuga",
+      "kachina",
+      "yun_jin"
+    ]
+  },
+  {
+    "id": "yun_jin",
+    "nombre": "Yun Jin",
+    "rareza": 4,
+    "elemento": "Geo",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Aumento de daño de Ataque Normal",
+      "Aumento de Vel. de Ataque C6",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Cristalización",
+      "Vaporización",
+      "Mono Geo"
+    ],
+    "reemplazos_f2p": [
+      "kachina",
+      "gorou",
+      "illuga"
+    ]
+  },
+  {
+    "id": "navia",
+    "nombre": "Navia",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Energía Ousía",
+      "Daño Geo explosivo con fragmentos de Cristalización",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Cristalización",
+      "Cristalización Lunar",
+      "Mono Geo"
+    ],
+    "reemplazos_f2p": [
+      "ningguang",
+      "noelle",
+      "kachina"
+    ]
+  },
+  {
+    "id": "chiori",
+    "nombre": "Chiori",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Alto daño Geo fuera de campo",
+      "Sinergia con Creaciones Geo",
+      "Escalada vertical",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización",
+      "Cristalización Lunar"
+    ],
+    "reemplazos_f2p": [
+      "kachina",
+      "ningguang",
+      "illuga"
+    ]
+  },
+  {
+    "id": "kachina",
+    "nombre": "Kachina",
+    "rareza": 4,
+    "elemento": "Geo",
+    "arma": "Lanza",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental",
+      "Batería"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Escalada vertical de pilares de Flogisto",
+      "Bono de daño elemental con Pergamino del Héroe",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Mono Geo",
+      "Cristalización",
+      "Cristalización Lunar"
+    ],
+    "reemplazos_f2p": [
+      "ningguang",
+      "yun_jin",
+      "illuga"
+    ]
+  },
+  {
+    "id": "xilonen",
+    "nombre": "Xilonen",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Espada ligera",
+    "roles": [
+      "Soporte / Buffer",
+      "Healer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Reducción de resistencias PHEC y Geo 36%",
+      "Bono de daño con Pergamino del Héroe",
+      "Escalada vertical de pilares de Flogisto",
+      "Curación al personaje activo"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Cristalización",
+      "Electrocargado",
+      "Mono Pyro",
+      "Mono Geo"
+    ],
+    "reemplazos_f2p": [
+      "kachina",
+      "sacarosa",
+      "noelle"
+    ]
+  },
+  {
+    "id": "zibai",
+    "nombre": "Zibai",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Daño directo Cristalización Lunar",
+      "Rompe pilares Geo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Cristalización Lunar",
+      "Cristalización",
+      "Mono Geo"
+    ],
+    "reemplazos_f2p": [
+      "noelle",
+      "ningguang",
+      "kachina"
+    ]
+  },
+  {
+    "id": "illuga",
+    "nombre": "Illuga",
+    "rareza": 4,
+    "elemento": "Geo",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Presagio Lunar",
+      "Aumento de daño Geo y Cristalización Lunar por ME",
+      "Aumento de Prob. y Daño CRIT Geo",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Cristalización Lunar",
+      "Mono Geo",
+      "Cristalización"
+    ],
+    "reemplazos_f2p": [
+      "gorou",
+      "kachina",
+      "yun_jin"
+    ]
+  },
+  {
+    "id": "linnea",
+    "nombre": "Linnéa",
+    "rareza": 5,
+    "elemento": "Geo",
+    "arma": "Arco",
+    "roles": [
+      "Soporte / Buffer",
+      "Healer",
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Reducción de RES Geo",
+      "Curación grupal",
+      "Derriba enemigos voladores",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Cristalización Lunar",
+      "Cristalización",
+      "Mono Geo"
+    ],
+    "reemplazos_f2p": [
+      "illuga",
+      "gorou",
+      "kachina"
+    ]
+  },
+  {
+    "id": "barbara",
+    "nombre": "Bárbara",
+    "rareza": 4,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "Healer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Curación grupal",
+      "Rompe escudos Pyro",
+      "Driver Hydro económico"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Electrocargado",
+      "Congelación"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "candace",
+      "aino"
+    ]
+  },
+  {
+    "id": "xingchiu",
+    "nombre": "Xingchiu",
+    "rareza": 4,
+    "elemento": "Hydro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Batería",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Hydro líder fuera de campo",
+      "Rompe escudos Pyro",
+      "Reducción de daño y resistencia a la interrupción",
+      "Curación menor"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Crepitar",
+      "Electrocargado",
+      "Congelación",
+      "Florecimiento"
+    ],
+    "reemplazos_f2p": [
+      "aino",
+      "candace",
+      "barbara"
+    ]
+  },
+  {
+    "id": "mona",
+    "nombre": "Mona",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "Soporte / Buffer",
+      "Aplicador elemental",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Aumento masivo de daño con Presagio",
+      "Bono a Vaporización y reacciones Hydro",
+      "Provocación",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Congelación",
+      "Taumaturgia / Aquelarre",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "candace",
+      "barbara"
+    ]
+  },
+  {
+    "id": "tartaglia",
+    "nombre": "Tartaglia",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Hydro explosiva en área",
+      "Rompe escudos Pyro",
+      "Derriba enemigos voladores",
+      "Bono +1 nivel Ataque Normal"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Electrocargado",
+      "Florecimiento"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "candace",
+      "barbara"
+    ]
+  },
+  {
+    "id": "sangonomiya_kokomi",
+    "nombre": "Sangonomiya Kokomi",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "Healer",
+      "Aplicador elemental",
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Curación grupal y de campo",
+      "Aplicación Hydro en área constante",
+      "Rompe escudos Pyro",
+      "Driver de Florecimiento"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Congelación",
+      "Sobreflorecimiento",
+      "Electrocargado",
+      "Mono Hydro"
+    ],
+    "reemplazos_f2p": [
+      "barbara",
+      "xingchiu",
+      "aino"
+    ]
+  },
+  {
+    "id": "kamisato_ayato",
+    "nombre": "Kamisato Ayato",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Espada ligera",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Hydro amplia y cómoda",
+      "Rompe escudos Pyro",
+      "Driver flexible"
+    ],
+    "arquetipos": [
+      "Sobreflorecimiento",
+      "Electrocargado",
+      "Vaporización",
+      "Congelación",
+      "Crepitar"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "candace",
+      "barbara"
+    ]
+  },
+  {
+    "id": "yelan",
+    "nombre": "Yelan",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Arco",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Soporte / Buffer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Alto daño Hydro fuera de campo",
+      "Aumento progresivo de daño hasta 50%",
+      "Derriba enemigos voladores",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Electrocargado",
+      "Congelación",
+      "Mono Hydro",
+      "Crepitar"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "aino",
+      "candace"
+    ]
+  },
+  {
+    "id": "candace",
+    "nombre": "Candace",
+    "rareza": 4,
+    "elemento": "Hydro",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Infusión Hydro cuerpo a cuerpo",
+      "Aumento de daño de Ataque Normal",
+      "Rompe escudos Pyro",
+      "Aplicación Hydro fuera de campo C6"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Vaporización",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "aino",
+      "barbara"
+    ]
+  },
+  {
+    "id": "nilou",
+    "nombre": "Nilou",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Restricción elemental Hydro/Dendro",
+      "Núcleos Feraces explosivos en área",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Florecimiento Lunar"
+    ],
+    "reemplazos_f2p": [
+      "barbara",
+      "xingchiu",
+      "candace"
+    ]
+  },
+  {
+    "id": "viajero_hydro",
+    "nombre": "Viajero (Hydro)",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Energía Pneuma",
+      "Rompe escudos Pyro",
+      "Generación de gotas primigenias"
+    ],
+    "arquetipos": [
+      "Florecimiento",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "barbara",
+      "aino"
+    ]
+  },
+  {
+    "id": "neuvillette",
+    "nombre": "Neuvillette",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Energía Pneuma",
+      "Daño Hydro sostenido en área",
+      "Autocuración y fluctuación de Vida para Furina",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Electrocargado",
+      "Congelación",
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Electrocargado Lunar"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "barbara",
+      "candace"
+    ]
+  },
+  {
+    "id": "furina",
+    "nombre": "Furina",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Healer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Energía Pneuma",
+      "Energía Ousía",
+      "Aumento de daño grupal hasta 75% por fluctuación de Vida",
+      "Alto daño Hydro fuera de campo",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Congelación",
+      "Electrocargado",
+      "Sobreflorecimiento",
+      "Mono Hydro",
+      "Electrocargado Lunar"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "aino",
+      "candace"
+    ]
+  },
+  {
+    "id": "sigewinne",
+    "nombre": "Sigewinne",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Arco",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Energía Ousía",
+      "Curación grupal con Habilidad Elemental",
+      "Aumento de daño de Habilidad Elemental fuera de campo",
+      "Sinergia Furina",
+      "Derriba enemigos voladores"
+    ],
+    "arquetipos": [
+      "Mono Hydro",
+      "Congelación",
+      "Electrocargado",
+      "Vaporización"
+    ],
+    "reemplazos_f2p": [
+      "barbara",
+      "dahlia",
+      "xingchiu"
+    ]
+  },
+  {
+    "id": "mualani",
+    "nombre": "Mualani",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Daño masivo de Vaporización directa",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "candace",
+      "barbara"
+    ]
+  },
+  {
+    "id": "dahlia",
+    "nombre": "Dahlia",
+    "rareza": 4,
+    "elemento": "Hydro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Escudero",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Escudo renovable con Congelación y Ataques Normales",
+      "Aumento de Vel. de Ataque hasta 20%",
+      "Impulso aéreo"
+    ],
+    "arquetipos": [
+      "Congelación",
+      "Mono Hydro"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "barbara",
+      "candace"
+    ]
+  },
+  {
+    "id": "aino",
+    "nombre": "Aino",
+    "rareza": 4,
+    "elemento": "Hydro",
+    "arma": "Mandoble",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Presagio Lunar",
+      "Aumento de Maestría Elemental grupal",
+      "Rompe escudos Pyro",
+      "Rompe pilares Geo"
+    ],
+    "arquetipos": [
+      "Electrocargado Lunar",
+      "Florecimiento Lunar",
+      "Cristalización Lunar",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "xingchiu",
+      "barbara",
+      "candace"
+    ]
+  },
+  {
+    "id": "columbina",
+    "nombre": "Columbina",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental",
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Presagio Lunar",
+      "Habilitador Reacciones Lunares",
+      "Habilita y potencia las tres Reacciones Lunares",
+      "Dominio Lunar de aumento de daño",
+      "Rompe escudos Pyro"
+    ],
+    "arquetipos": [
+      "Electrocargado Lunar",
+      "Florecimiento Lunar",
+      "Cristalización Lunar",
+      "Electrocargado"
+    ],
+    "reemplazos_f2p": [
+      "aino",
+      "xingchiu",
+      "barbara"
+    ]
+  },
+  {
+    "id": "vodyanitsa",
+    "nombre": "Vodyanitsa",
+    "rareza": 5,
+    "elemento": "Hydro",
+    "arma": "Catalizador",
+    "roles": [
+      "Healer",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Sinergia Destello Estelar",
+      "Reducción de RES Anemo, Cryo e Hydro",
+      "Aumento de daño de Torbellino Estelar, Cryo e Hydro",
+      "Resistencia a la interrupción",
+      "Curación continua"
+    ],
+    "arquetipos": [
+      "Torbellino Estelar",
+      "Congelación",
+      "Mono Hydro",
+      "Superconductor Estelar"
+    ],
+    "reemplazos_f2p": [
+      "barbara",
+      "dahlia",
+      "xingchiu"
+    ]
+  },
+  {
+    "id": "amber",
+    "nombre": "Amber",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Arco",
+    "roles": [
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Rompe escudos Cryo rápidamente con Definitiva",
+      "Rompe escudos Dendro",
+      "Provocación"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Vaporización",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "xiangling",
+      "bennett",
+      "yanfei"
+    ]
+  },
+  {
+    "id": "xiangling",
+    "nombre": "Xiangling",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Lanza",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Aplicación Pyro sin TdE interno en Definitiva",
+      "Rompe escudos Cryo",
+      "Rompe escudos Electro",
+      "Rompe escudos Dendro",
+      "Saturación Pyro para Magmadragón"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Mono Pyro",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "thoma",
+      "bennett",
+      "amber"
+    ]
+  },
+  {
+    "id": "bennett",
+    "nombre": "Bennett",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Soporte / Buffer",
+      "Healer",
+      "Batería",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Aumento masivo de ATQ fijo",
+      "Batería Pyro",
+      "Rompe escudos Cryo",
+      "Rompe escudos Electro",
+      "Limpieza elemental Pyro"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Mono Pyro",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "chevreuse",
+      "thoma",
+      "iansan"
+    ]
+  },
+  {
+    "id": "diluc",
+    "nombre": "Diluc",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Rompe pilares Geo",
+      "Rompe escudos Cryo",
+      "Rompe escudos Geo",
+      "Ataque Descendente con Xianyun"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "gaming",
+      "yanfei",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "klee",
+    "nombre": "Klee",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental",
+      "Batería"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Rompe escudos Cryo",
+      "Rompe escudos Geo con bombas",
+      "Reducción de DEF C2"
+    ],
+    "arquetipos": [
+      "Mono Pyro",
+      "Taumaturgia / Aquelarre",
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "yanfei",
+      "gaming",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "xinyan",
+    "nombre": "Xinyan",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Mandoble",
+    "roles": [
+      "Escudero",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Rompe pilares Geo",
+      "Rompe escudos Cryo",
+      "Aumento de Daño Físico",
+      "Limpieza elemental Pyro"
+    ],
+    "arquetipos": [
+      "Daño Físico",
+      "Sobrecarga",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "thoma",
+      "bennett",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "hu_tao",
+    "nombre": "Hu Tao",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Daño explosivo monotarget con Vaporización",
+      "Rompe escudos Cryo",
+      "Escalado con Vida Máx."
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "gaming",
+      "yanfei",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "yanfei",
+    "nombre": "Yanfei",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Catalizador",
+    "roles": [
+      "DPS en campo",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Ataques Pyro a distancia teledirigidos",
+      "Rompe escudos Cryo",
+      "Rompe escudos Geo con Ataque Cargado",
+      "Escudo propio C4"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Sobrecarga",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "gaming",
+      "xiangling",
+      "amber"
+    ]
+  },
+  {
+    "id": "yoimiya",
+    "nombre": "Yoimiya",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Derriba enemigos voladores",
+      "Daño Pyro rápido a distancia",
+      "Rompe escudos Cryo"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Sobrecarga",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "yanfei",
+      "gaming",
+      "amber"
+    ]
+  },
+  {
+    "id": "thoma",
+    "nombre": "Thoma",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Lanza",
+    "roles": [
+      "Escudero",
+      "Aplicador elemental",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Detonador Crepitar óptimo",
+      "Escudo acumulable",
+      "Rompe escudos Cryo",
+      "Bono de Ataques Normales y Cargados C6"
+    ],
+    "arquetipos": [
+      "Crepitar",
+      "Quemadura",
+      "Sobrecarga",
+      "Vaporización"
+    ],
+    "reemplazos_f2p": [
+      "xiangling",
+      "bennett",
+      "xinyan"
+    ]
+  },
+  {
+    "id": "dehya",
+    "nombre": "Dehya",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Mandoble",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Mitigación de daño y resistencia a la interrupción",
+      "Rompe pilares Geo",
+      "Aplicación Pyro constante para Quemadura"
+    ],
+    "arquetipos": [
+      "Quemadura",
+      "Derretido",
+      "Crepitar",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "thoma",
+      "xinyan",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "lyney",
+    "nombre": "Lyney",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Arco",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Energía Pneuma",
+      "Derriba enemigos voladores",
+      "Daño explosivo en Mono Pyro",
+      "Provocación",
+      "Rompe escudos Cryo"
+    ],
+    "arquetipos": [
+      "Mono Pyro",
+      "Quemadura",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "yanfei",
+      "gaming",
+      "amber"
+    ]
+  },
+  {
+    "id": "chevreuse",
+    "nombre": "Chevreuse",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Lanza",
+    "roles": [
+      "Soporte / Buffer",
+      "Healer",
+      "Batería"
+    ],
+    "aplicacion_elemental": "baja",
+    "especialidades": [
+      "Energía Ousía",
+      "Restricción elemental Pyro/Electro",
+      "Reducción de RES Pyro y Electro 40%",
+      "Aumento de ATQ 40%",
+      "Bono elemental C6"
+    ],
+    "arquetipos": [
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "bennett",
+      "thoma",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "gaming",
+    "nombre": "Gaming",
+    "rareza": 4,
+    "elemento": "Pyro",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Ataque Descendente Pyro",
+      "Rompe pilares Geo",
+      "Rompe escudos Cryo",
+      "Rompe escudos Geo"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga"
+    ],
+    "reemplazos_f2p": [
+      "yanfei",
+      "xiangling",
+      "bennett"
+    ]
+  },
+  {
+    "id": "arlecchino",
+    "nombre": "Arlecchino",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Lanza",
+    "roles": [
+      "DPS en campo"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Pacto Vital con infusión Pyro persistente al cambiar",
+      "No depende de Habilidad Definitiva",
+      "Rompe escudos Cryo",
+      "Rompe escudos Dendro"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "gaming",
+      "yanfei",
+      "xiangling"
+    ]
+  },
+  {
+    "id": "mavuika",
+    "nombre": "Mavuika",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Mandoble",
+    "roles": [
+      "DPS en campo",
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Sin coste de Energía Elemental",
+      "Daño explosivo con Derretido y Vaporización",
+      "Aplicación Pyro fuera de campo",
+      "Rompe pilares Geo",
+      "Escalada vertical"
+    ],
+    "arquetipos": [
+      "Derretido",
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Mono Pyro"
+    ],
+    "reemplazos_f2p": [
+      "xiangling",
+      "gaming",
+      "bennett"
+    ]
+  },
+  {
+    "id": "viajero_pyro",
+    "nombre": "Viajero (Pyro)",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Aplicador elemental",
+      "Soporte / Buffer"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Bendición Noctámbula",
+      "Bono de daño con Pergamino del Héroe",
+      "Rompe escudos Cryo",
+      "Rompe escudos Dendro",
+      "Detonador Crepitar"
+    ],
+    "arquetipos": [
+      "Vaporización",
+      "Sobrecarga",
+      "Crepitar",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "xiangling",
+      "thoma",
+      "bennett"
+    ]
+  },
+  {
+    "id": "durin",
+    "nombre": "Durin",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Espada ligera",
+    "roles": [
+      "Sub-DPS fuera de campo",
+      "Soporte / Buffer",
+      "Aplicador elemental"
+    ],
+    "aplicacion_elemental": "alta",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Forma Luz con reducción de RES hasta 35%",
+      "Forma Oscuridad con daño amplificado de Vaporización y Derretido",
+      "Rompe escudos Cryo"
+    ],
+    "arquetipos": [
+      "Taumaturgia / Aquelarre",
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "xiangling",
+      "bennett",
+      "thoma"
+    ]
+  },
+  {
+    "id": "nicole",
+    "nombre": "Nicole",
+    "rareza": 5,
+    "elemento": "Pyro",
+    "arma": "Catalizador",
+    "roles": [
+      "Soporte / Buffer",
+      "Escudero",
+      "Sub-DPS fuera de campo"
+    ],
+    "aplicacion_elemental": "media",
+    "especialidades": [
+      "Taumaturgia / Aquelarre",
+      "Aumento universal de ATQ y escudo grupal",
+      "Ataques coordinados adaptativos",
+      "Rompe escudos Cryo"
+    ],
+    "arquetipos": [
+      "Taumaturgia / Aquelarre",
+      "Mono Pyro",
+      "Sobrecarga",
+      "Derretido",
+      "Vaporización",
+      "Quemadura"
+    ],
+    "reemplazos_f2p": [
+      "bennett",
+      "thoma",
+      "chevreuse"
+    ]
+  }
+]

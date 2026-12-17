@@ -1,0 +1,2636 @@
+[
+  {
+    "id": "stormterror",
+    "nombre": "Stormterror",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Anemo",
+      "Cryo",
+      "Pyro",
+      "Hydro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Arquero o DPS a distancia para golpear el núcleo",
+      "Escalado al cuello al romper la barra blanca"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Aceleración / Intensificación / Propagación",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Destruye la barra blanca de sus garras cuando se posa en la plataforma y trepa a su cuello (o dispara con arco) para dañar el coágulo; usa las corrientes de viento para cambiar de plataforma cuando agriete el suelo."
+  },
+  {
+    "id": "rey_lobo_del_norte",
+    "nombre": "Rey Lobo del Norte, Señor de los Lobos",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [
+      "Anemo",
+      "Cryo"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Geo",
+      "Dendro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Evitar DPS Anemo y Cryo por inmunidad total"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "consejo_tactico": "Es 100% inmune a Anemo y Cryo en todas sus fases; mantén un escudo o curación constante durante su segunda fase para resistir sus ondas expansivas de hielo y viento."
+  },
+  {
+    "id": "nobile",
+    "nombre": "Nobile",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Hydro",
+      "Electro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Evitar contraataque elemental del mismo elemento en fase 1 y 2",
+      "Limpiar marca Obstrucción del flujo tocando el borde de la arena"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Quemadura",
+      "Vaporización",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "consejo_tactico": "Tiene 50% de RES Hydro en fase 1, 50% Electro en fase 2 y 70% a ambos en fase 3; si te aplica la marca de Obstrucción del flujo, corre al muro perimetral Pyro para disiparla y evitar su ataque letal."
+  },
+  {
+    "id": "azhdaha",
+    "nombre": "Azhdaha",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Geo",
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Dendro",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Escudero obligatorio para evitar daño elemental continuo por marca",
+      "Revisar los dos elementos infundidos de la semana antes de entrar"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Florecimiento Lunar",
+      "Torbellino Estelar"
+    ],
+    "consejo_tactico": "Posee 70% de RES Geo innata y suma 60%–70% a los dos elementos rotativos que absorbe; lleva siempre un escudero para anular sus marcas de daño continuo o un healer grupal potente."
+  },
+  {
+    "id": "signora",
+    "nombre": "Signora",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Cryo",
+      "Pyro"
+    ],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Destruir Corazones de Escarcha/Llama si el medidor ambiental se llena",
+      "Pyro o polillas carmesí para romper el capullo Cryo entre fases"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "consejo_tactico": "Tiene 50% de RES Cryo en fase 1 y 70% de RES Pyro en fase 2; recoge las Polillas Carmesí para derretir su capullo Cryo de transición y acércate a los mecanismos de las esquinas para reiniciar el Frío/Calor extremo."
+  },
+  {
+    "id": "todopoderosa_narukami",
+    "nombre": "Todopoderosa Narukami de la catástrofe",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Al menos un personaje Electro para cargar instantáneamente el orbe protector ante el corte mortal",
+      "Rompe-escudos Electro para acortar su forma transformada"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Superconductor Estelar",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Aplica Dendro, Cryo o Pyro contra su armadura Electro para aturdirla con -50% RES; cuando invoque las Flores de la Calamidad, golpea una con Electro para abrir el escudo protector contra su golpe letal."
+  },
+  {
+    "id": "dios_mecanico_prodigo",
+    "nombre": "Dios Mecánico, el Pródigo",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Electro"
+    ],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Arquero o catalizador a distancia para destruir las torretas aéreas de la fase 2",
+      "Recoger bloques de energía para cargar la Terminal Akasha"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Aceleración / Intensificación / Propagación",
+      "Superconductor Estelar",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "En fase 1 tiene 50% RES Electro; en fase 2 (90% RES Electro y alta RES general hasta romper su escudo) recoge bloques para disparar la Terminal Akasha y usa ataques Pyro, Cryo o Dendro a distancia contra los 4 motores antes de su bomba mortal."
+  },
+  {
+    "id": "guardian_oasis_apep",
+    "nombre": "Guardián del Oasis de Apep",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Dendro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Hydro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Control de masas o daño en área para proteger el Corazón del Oasis en fase 2",
+      "Entrar en los domos protectores durante el apocalipsis de fase 3"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Superconductor Estelar",
+      "Torbellino Estelar"
+    ],
+    "consejo_tactico": "Cuenta con 70% de RES Dendro en fase 1 y 3; prioriza daño en área en la fase intermedia de oleadas y refúgiate dentro de los himnos protectores verdes cuando cargue su explosión global."
+  },
+  {
+    "id": "narval_devoraestrellas",
+    "nombre": "Narval Devoraestrellas",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Hydro"
+    ],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Energía Pneuma / Ousía para romper el Ojo del Vórtice y paralizar al Espectro Oscuro",
+      "Arquero o habilidades de largo alcance para alcanzar a la ballena"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Aceleración / Intensificación / Propagación",
+      "Superconductor Estelar",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Posee 70% de RES Hydro fuera y 70% RES Electro en su sombra interior; utiliza un ataque Pneuma u Ousía contra el Ojo del Vórtice y el Espectro Oscuro para aturdir al Narval y dejarlo vulnerable."
+  },
+  {
+    "id": "la_sota",
+    "nombre": "La Sota",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Hydro",
+      "Cryo",
+      "Electro",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Healer capaz de curar el Pacto Vital y habilitar el Ataque Cargado de contraataque",
+      "Evitar DPS Pyro por 70% RES Pyro"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Superconductor Estelar",
+      "Electrocargado Lunar",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Tiene 70% de RES Pyro y aplica Pacto Vital con sus golpes; cúrate por encima del umbral para eliminar el Pacto Vital y golpéala con un Ataque Cargado para infligir daño real e interrumpir sus remates."
+  },
+  {
+    "id": "senor_fuego_primigenio_corroido",
+    "nombre": "Señor del Fuego Primigenio Corroído",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Abismo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Electro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Bendición Noctámbula o ataques elementales de altísima frecuencia para romper la Protección Vacua",
+      "Healer contra corrosión destructiva que atraviesa escudos"
+    ],
+    "arquetipos_recomendados": [
+      "Quemadura",
+      "Sobrecarga",
+      "Sobreflorecimiento",
+      "Vaporización"
+    ],
+    "consejo_tactico": "A diferencia de su nombre, no tiene alta RES Pyro; usa personajes con Bendición Noctámbula (que multiplican x3 el daño a su Protección Vacua) o Quemadura/Sobreflorecimiento para derribar su escudo antes de que destruya el suelo."
+  },
+  {
+    "id": "ajedrez_guardapuertas",
+    "nombre": "Ajedrez Guardapuertas",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Electro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Hydro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Reacción Congelación (Hydro + Cryo) para congelar a la Reina Sublimada en fase 2",
+      "Posicionar a la Reina congelada en la trayectoria del Rey Ascendido"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Torbellino Estelar",
+      "Derretido",
+      "Vaporización"
+    ],
+    "consejo_tactico": "En la segunda fase debes congelar a la Reina Sublimada con Hydro y Cryo y atraer la carga del Rey Ascendido contra ella para cancelar el Golpe Letal y debilitarlos."
+  },
+  {
+    "id": "hereje_luna_falsa",
+    "nombre": "Hereje de la Luna Falsa",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Dendro",
+      "Geo",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Obedecer temporalmente las Prohibiciones de la línea ley",
+      "Entrar en la fisura dimensional para destruir la fuente de poder",
+      "Daño sostenido en lugar de un único impacto superior al 20% de su Vida"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado Lunar",
+      "Florecimiento Lunar",
+      "Cristalización Lunar",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Si sobrevive a un solo golpe que supere el 20% de su Vida Máx., eleva todas sus RES al 160% y recupera ese daño; respeta sus prohibiciones temporales y entra en la fisura para anular su sobrecarga lunar."
+  },
+  {
+    "id": "senor_supremo_camino_heretico",
+    "nombre": "Señor Supremo del Camino Herético",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Electro",
+      "Hydro",
+      "Dendro",
+      "Cryo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Romper los nodos laterales (3 golpes por nodo) de la barrera del Irminsul",
+      "Alta frecuencia de golpes (35 impactos) para vaciar la barra de furia en 35 s"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Sobreflorecimiento",
+      "Electrocargado Lunar",
+      "Torbellino Estelar"
+    ],
+    "consejo_tactico": "En fase 2 despliega una barrera del Irminsul con +300% RES y cuenta atrás mortal de 35 segundos; destruye los nodos laterales, esquiva los muros por sus brechas y asesta 35 impactos rápidos para aturdirlo 12 segundos."
+  },
+  {
+    "id": "matriz_eternidad_trascendental",
+    "nombre": "Matriz de Eternidad Trascendental Algorítmica",
+    "categoria": "Jefe Semanal",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo",
+      "Electro",
+      "Anemo",
+      "Hydro",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Destruir todos los Luminocubos antes del protocolo de castigo",
+      "Superar los campos de pruebas de las cuatro autoridades (Vida, Muerte, Tiempo, Espacio)",
+      "Healer o Escudero por presión sostenida"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Electrocargado Lunar",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Con 10% de resistencia base homogénea, alterna campos de prueba ligados a las cuatro autoridades; prioriza destruir todos los Luminocubos en cuanto aparezcan para interrumpir su protocolo punitivo."
+  },
+  {
+    "id": "hipostasis_anemo",
+    "nombre": "Hipóstasis Anemo",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Anemo"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Cryo",
+      "Electro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Recoger los 4 orbes Anemo planeando en las corrientes al final del combate"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Es 100% inmune a Anemo y solo vulnerable cuando expone su núcleo; al llegar a vida crítica planea por las corrientes de viento para recoger los 4 orbes y evitar que se cure."
+  },
+  {
+    "id": "hipostasis_electro",
+    "nombre": "Hipóstasis Electro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Electro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación rápida de Pyro, Cryo o Dendro para destruir los 3 prismas finales"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Quemadura",
+      "Vaporización",
+      "Congelación"
+    ],
+    "consejo_tactico": "Es 100% inmune a Electro; reserva habilidades Pyro, Cryo o Dendro de recarga corta para destruir los tres prismas de resurrección cuando caiga al mínimo de vida."
+  },
+  {
+    "id": "hipostasis_geo",
+    "nombre": "Hipóstasis Geo",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Geo"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Geo"
+    ],
+    "elementos_contador": [
+      "Geo",
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Mandoble o ataques explosivos pesados para derribar pilares de basalto y los 3 pilares finales"
+    ],
+    "arquetipos_recomendados": [
+      "Sobrecarga",
+      "Vaporización",
+      "Derretido",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Aunque es inmune al daño Geo, los ataques Geo de Zhongli/Noelle y los mandobles destruyen sus pilares rápidamente; guarda la Definitiva o el mandoble para quebrar los 3 pilares de resurrección."
+  },
+  {
+    "id": "hipostasis_cryo",
+    "nombre": "Hipóstasis Cryo",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Cryo"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Ataques Cargados cuerpo a cuerpo para devolver los Frutos Escarchados contra su escudo final",
+      "Pyro para rematar la barrera Cryo"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Crepitar"
+    ],
+    "consejo_tactico": "Es 100% inmune a Cryo; cuando se encierre en su escudo regenerativo, pégate a los Frutos Escarchados y golpéalos con Ataques Cargados en dirección al cubo para romper la barrera en segundos."
+  },
+  {
+    "id": "hipostasis_pyro",
+    "nombre": "Hipóstasis Pyro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Pyro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicador Hydro constante para apagar su escudo ígneo y las 3 semillas de fuego"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado",
+      "Congelación",
+      "Florecimiento",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Comienza inmune y protegido por un escudo Pyro regenerativo; usa ataques Hydro rápidos para extinguirlo, aprovecha la ventana vulnerable y apaga de inmediato sus 3 semillas de fuego."
+  },
+  {
+    "id": "hipostasis_hydro",
+    "nombre": "Hipóstasis Hydro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Hydro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Hydro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Dendro o Cryo para destruir las 3 gotas Hydro finales antes de que lleguen al núcleo"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Derretido",
+      "Quemadura",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Es 100% inmune a Hydro y destruye muy rápido a sus gotas curativas si las golpeas con Cryo o Dendro; elimina las 3 gotas finales antes de que alcancen el centro."
+  },
+  {
+    "id": "hipostasis_dendro",
+    "nombre": "Hipóstasis Dendro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Dendro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Dendro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Al menos un personaje Dendro obligatorio para purificar las médulas finales",
+      "Electro muy recomendado para acelerar la purificación",
+      "Evitar Pyro sobre las médulas finales"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Electrocargado",
+      "Sobreflorecimiento",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Es inmune al daño Dendro pero exige llevar un personaje Dendro para purificar sus tres Médulas Restauradoras al final del combate; aplica Electro sobre las médulas ya purificadas para acelerar la barra."
+  },
+  {
+    "id": "regisvid_cryo",
+    "nombre": "Regisvid Cryo",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Cryo"
+    ],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Pyro para romper rápidamente la corola de la raíz o la cabeza"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Crepitar"
+    ],
+    "consejo_tactico": "Posee alta resistencia general mientras su núcleo Cryo esté intacto; derrite la corola de la base con Pyro para derribarla y reducir todas sus resistencias."
+  },
+  {
+    "id": "regisvid_pyro",
+    "nombre": "Regisvid Pyro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Hydro para destruir la corola Pyro en pocos golpes"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Florecimiento"
+    ],
+    "consejo_tactico": "Apaga la corola Pyro en su raíz con Hydro para aturdirla al instante y abrir una larga ventana de daño con resistencias reducidas."
+  },
+  {
+    "id": "regisvid_electro",
+    "nombre": "Regisvid Electro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Electro"
+    ],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Dendro, Cryo o Pyro para destruir el pistilo y evitar la explosión de pistilos opuestos"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Quemadura",
+      "Vaporización",
+      "Congelación"
+    ],
+    "consejo_tactico": "Destruye su núcleo Electro con Cryo, Pyro o Dendro y elimina los pistilos cargados que suelta antes de que colisionen entre sí."
+  },
+  {
+    "id": "oceanida",
+    "nombre": "Oceánida",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Hydro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo",
+      "Dendro",
+      "Electro",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Arquero o catalizador a distancia para alcanzar a las aves hidromiméticas voladoras",
+      "Escudero o Healer contra explosiones de ranas y pinzones"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Derretido",
+      "Superconductor Estelar",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Todos los seres hidromiméticos son inmunes a Hydro; lleva un atacante Cryo o Electro a distancia para derribar a los halcones voladores y congela a los cangrejos y jabalíes."
+  },
+  {
+    "id": "protodragarto_geo",
+    "nombre": "Protodragarto Geo",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Geo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Geo",
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Escudero (preferiblemente Geo o del elemento del jefe) para reflejar la Lluvia Primordial"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobreflorecimiento",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Posee 50% RES Geo y 50% a su elemento imbuido; mantén un escudo activo cuando lance la Lluvia Primordial para reflejar un gran porcentaje de su Vida Máx. y bajar sus resistencias."
+  },
+  {
+    "id": "oni_espadachin",
+    "nombre": "Oni Espadachín",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Combate cuerpo a cuerpo para evitar que bloquee proyectiles a distancia",
+      "Empujarlo hacia el borde de la arena para limitar su retroceso"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Derretido",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Bloquea ataques a distancia y entra en fase 2 al 70% de vida con una explosión Cryo/Anemo; colócate a su espalda hacia el borde de la sala para evitar que se desplace lejos."
+  },
+  {
+    "id": "maquinaria_eterna",
+    "nombre": "Maquinaria Eterna",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Concentrar el daño en el Centinela de las Ruinas marcado con halo brillante durante la fase invulnerable"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Superconductor Estelar",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "consejo_tactico": "Tiene 70% de RES Física; al dividirse al 30% de vida (o tras 40 s), derrota únicamente al Centinela rodeado por un anillo luminoso para paralizar al jefe con -40% RES."
+  },
+  {
+    "id": "manifestacion_del_trueno",
+    "nombre": "Manifestación del Trueno",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Electro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Cryo",
+      "Dendro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Atacantes a distancia o de gran movilidad por sus vuelos frecuentes",
+      "Aura Electro permanente aprovechable para Sobrecarga y Propagación"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Quemadura",
+      "Florecimiento"
+    ],
+    "consejo_tactico": "Es 100% inmune a Electro y vuela con rapidez si te marcan sus sondas; aprovecha su aura Electro permanente para desencadenar reacciones gratuitas con DPS a distancia Pyro, Cryo o Dendro."
+  },
+  {
+    "id": "rey_acechador_dorado",
+    "nombre": "Rey Acechador Dorado",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Geo"
+    ],
+    "elementos_contador": [
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Personaje Geo (preferiblemente catalizador o con habilidad rápida) para destruir las 3 Calaveras Acechadoras",
+      "Healer grupal contra la Corrosión que atraviesa escudos"
+    ],
+    "arquetipos_recomendados": [
+      "Cristalización",
+      "Cristalización Lunar",
+      "Sobreflorecimiento",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Al 70% de vida se vuelve invulnerable con un escudo que solo cae tras destruir 3 calaveras con ataques Geo; lleva un healer grupal para contrarrestar su Corrosión acumulable."
+  },
+  {
+    "id": "manada_dragartos_profundidades",
+    "nombre": "Manada de Dragartos de las Profundidades",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Cryo",
+      "Electro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Hydro",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Derrotar a ambos dragartos con menos de 10 s de diferencia en el Abismo",
+      "Evitar el chorro purificador que drena Energía Elemental"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Quemadura",
+      "Crepitar",
+      "Florecimiento"
+    ],
+    "consejo_tactico": "El dragarto Hielo mordaz resiste Cryo y el Engulletruenos resiste Electro; desgasta a ambos de forma pareja para impedir que se revivan mutuamente en el Abismo y esquiva sus proyectiles drenadores de energía."
+  },
+  {
+    "id": "serpiente_de_las_ruinas",
+    "nombre": "Serpiente de las Ruinas",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Daño explosivo en ventanas cortas por sus inmersiones subterráneas",
+      "Golpear los 4 núcleos brillantes (o usar Canalizador Lumínico en mundo abierto) mientras carga el vórtice"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Vaporización",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Posee 70% RES Física y pasa gran parte del combate bajo tierra; prioriza equipos con habilidades desplegables o ráfagas cortas y ataca sus segmentos iluminados cuando gira en el centro."
+  },
+  {
+    "id": "espantohongo_plumaverde",
+    "nombre": "Espantohongo Plumaverde",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Dendro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Electro",
+      "Pyro",
+      "Hydro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Electro o Aceleración para llenar su barra de Estimulación y dejarlo exhausto",
+      "Evitar Pyro si se busca su aturdimiento por Estimulación"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Superconductor Estelar",
+      "Electrocargado",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Tiene 80% de RES Dendro; aplica Electro para llenar su medidor de furia, esquiva su ataque frenético y aprovecha los 15 segundos de agotamiento con resistencias reducidas."
+  },
+  {
+    "id": "dragon_aciagoeterno",
+    "nombre": "Dragón Aciagoeterno",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Arquero para puntos débiles aéreos en sus dos alas",
+      "Doble fuente de daño elemental para evitar su absorción elemental (+70% RES)"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Vaporización",
+      "Aceleración / Intensificación / Propagación",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Comienza volando en el Abismo y absorbe el elemento que más daño le infligió (+70% RES); dispara a los núcleos de ambas alas con un arquero para derribarlo y borrar esa resistencia."
+  },
+  {
+    "id": "asimon",
+    "nombre": "Algoritmo de Semi-Incesante Matriz de Observación Navegadora",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Electro",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Reacción Aceleración (Dendro + Electro) para revelar invisibilidad instantáneamente",
+      "Alternativamente, destruir piezas y aplicar Electro al núcleo recuperador"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Superconductor Estelar",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Cuando se vuelva invisible con alta RES, desencadena Aceleración (Dendro + Electro) sobre su silueta para paralizarlo al instante sin perder tiempo destruyendo sus piezas."
+  },
+  {
+    "id": "gusano_de_sutej",
+    "nombre": "Gusano de Sutej",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Anemo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Arquero o habilidades en área PHEC para detonar 2 Balas de Erosión Anemo en el aire",
+      "Daño explosivo en ventanas cortas de 10 segundos"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Superconductor Estelar",
+      "Congelación",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Tiene 90% RES Anemo y 55% al resto en superficie; cuando flote e invoque orbes de viento, golpea 2 orbes con el elemento de tu DPS (Pyro, Hydro, Electro o Cryo) para derribarlo y reducir esa RES un 45%."
+  },
+  {
+    "id": "bautista_sacrilego",
+    "nombre": "Bautista Sacrílego",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Dendro",
+      "Pyro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Equipo multielemental capaz de romper 3 escudos consecutivos distintos",
+      "Destruir los 3 aros iniciales con reacciones para aturdirlo"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Crepitar",
+      "Vaporización",
+      "Derretido"
+    ],
+    "consejo_tactico": "Genera tres escudos elementales rotativos en secuencia (combinaciones de Pyro, Hydro, Electro y Cryo); Sobreflorecimiento y Crepitar cubren casi todas sus permutaciones sin atascarse."
+  },
+  {
+    "id": "emperador_piroacorazado",
+    "nombre": "Emperador Piroacorazado",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicador Hydro rápido (o Electro/Cryo en área) para romper sus cuernos Pyro elevados",
+      "Apagar los cangrejos menores en variantes de alta dificultad"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Congelación",
+      "Florecimiento"
+    ],
+    "consejo_tactico": "Mientras conserve sus cuernos Pyro mantiene una resistencia masiva a todo daño; golpéalos con Hydro cuando baje la cabeza (o con ataques verticales como Furina/Neuvillette) para derribarlo."
+  },
+  {
+    "id": "suite_criocefiro",
+    "nombre": "Suite Criocéfiro",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Anemo",
+      "Cryo"
+    ],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Energía Ousía contra el escudo Cryo de Coppelius o Pneuma contra los torbellinos de Coppelia",
+      "Pyro eficaz para romper el escudo de Coppelius sin Arjé"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Crepitar"
+    ],
+    "consejo_tactico": "Posee 70% RES Anemo y Cryo; en el duelo de Coppelius rompe su escudo Cryo de un golpe con Ousía o con ataques Pyro rápidos, y lleva curación/escudo ante sus cortes simultáneos."
+  },
+  {
+    "id": "corcel_de_mar_perlamilenario",
+    "nombre": "Corcel de Mar Perlamilenario",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Electro"
+    ],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Pyro, Cryo o Dendro directo (los Torbellinos no dañan la perla) para romper la Perla Extramarina",
+      "Destruir las 3 Medusas Resonantes si vuela"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Quemadura",
+      "Vaporización",
+      "Congelación"
+    ],
+    "consejo_tactico": "Inicia con una perla de 19U Electro que le otorga +90% RES general y 60% RES Electro base; usa Pyro, Cryo o Dendro directo para romperla antes de que ascienda y bloquee el combate."
+  },
+  {
+    "id": "generador_de_campo_experimental",
+    "nombre": "Generador de Campo Experimental",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Geo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Energía Pneuma (3 golpes) para cancelar su campo antigravedad Ousía",
+      "Saltar las ondas sísmicas Geo aprovechando la gravedad reducida"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Derretido",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Tiene 70% de RES Geo; usa la baja gravedad para saltar sobre sus ondas sísmicas (y ejecutar Ataques Descendentes gratuitos) o aplica 3 golpes Pneuma para desactivar su núcleo."
+  },
+  {
+    "id": "tulpa_hidromimetico",
+    "nombre": "Tulpa Hidromimético",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [
+      "Hydro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Cryo",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Eliminar los Semitulpa pequeños con Dendro, Cryo o Pyro antes de que el jefe los absorba",
+      "Aprovechar su aura Hydro permanente para reacciones sin aplicador Hydro"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Sobrecarga",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Es 100% inmune a Hydro pero regala aura Hydro infinita para Vaporización, Florecimiento y Sobreflorecimiento sin llevar personajes Hydro; destruye los Semitulpa para impedir su estado enfurecido."
+  },
+  {
+    "id": "golem_legado",
+    "nombre": "Gólem Legado",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Geo"
+    ],
+    "elementos_contador": [
+      "Geo",
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Mandoble, ataques Geo, Ataques Descendentes o Sobrecarga para romper su escudo Geo",
+      "Destruir el resonador musical con ataques pesados para drenar parte del escudo"
+    ],
+    "arquetipos_recomendados": [
+      "Sobrecarga",
+      "Cristalización",
+      "Cristalización Lunar",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Mientras conserve su escudo Geo mantiene +60% RES a todo; utiliza ataques pesados (Geo, mandoble, descendientes o Sobrecarga) y destruye el resonador que invoca para aturdirlo."
+  },
+  {
+    "id": "suanni_ermitana",
+    "nombre": "Suanni Ermitaña",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Hydro",
+      "Anemo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo",
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Cryo para congelarla durante su carga Hydro y luego romper el hielo (Derretido, Rompehielo o ataque pesado)",
+      "Ataques PHEC contra los 3 Orbes Espirituales en fase Anemo"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Superconductor Estelar",
+      "Sobrecarga",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Posee 70% RES Hydro y Anemo; congélala con Cryo cuando canalice agua y usa Derretido o un golpe pesado para paralizarla, y destruye los 3 orbes de viento con elementos PHEC en su fase Anemo."
+  },
+  {
+    "id": "rey_yumkasaurio_gloton",
+    "nombre": "Rey Yumkasaurio Glotón",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Dendro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicador Pyro para encender las 3 flamigranadas antes de que se las trague"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Tiene 70% de RES Dendro; prende fuego con Pyro a las flamigranadas que escupe al suelo para que le exploten al ingerirlas, causándole daño masivo y aturdiéndolo."
+  },
+  {
+    "id": "tirano_qucusaurio_aureoardiente",
+    "nombre": "Tirano Qucusaurio Aureoardiente",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicador Hydro a distancia o vertical para romper su protección Pyro aérea y las plumas ardientes del suelo"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Congelación",
+      "Florecimiento"
+    ],
+    "consejo_tactico": "Cuenta con 70% RES Pyro y asciende con escudo Pyro; apaga con Hydro las plumas que arroja al suelo y golpea su escudo al descender en picado (o con habilidades aéreas como Furina) para derribarlo."
+  },
+  {
+    "id": "automata_fuentenigma_configuracional",
+    "nombre": "Autómata Fuentenigma - Máquina configuracional",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro",
+      "Anemo",
+      "Geo",
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Geo",
+      "Anemo",
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Bendición Noctámbula para acelerar la fase de pilares",
+      "Escalada vertical (Kachina, Xilonen, Chasca, Ororon, Citlalí, Kaedehara Kazuha, Venti, Zhongli, Viajero (Geo)) para subir a los pilares de Flogisto y destruir los 2 núcleos"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Cristalización"
+    ],
+    "consejo_tactico": "Tiene 60% RES base a todo; activa la Bendición Noctámbula para forzar sus dos pilares de Flogisto Sólido, escala uno y planea al otro para destruir ambos núcleos y desplomar su RES a -30%."
+  },
+  {
+    "id": "cepa_abismatica",
+    "nombre": "Cepa Abismática",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Abismo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Electro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Bendición Noctámbula (3x progreso) o reacciones de altísima frecuencia (Quemadura, Sobreflorecimiento, Electrocargado) para romper 53–72 capas de Protección Vacua"
+    ],
+    "arquetipos_recomendados": [
+      "Quemadura",
+      "Sobreflorecimiento",
+      "Sobrecarga",
+      "Electrocargado"
+    ],
+    "consejo_tactico": "Su Protección Vacua exige entre 53 y 72 impactos elementales en ventana corta (o un tercio con ataques de Bendición Noctámbula); si no se rompe a tiempo detona un ataque mortal y mantiene resistencias elevadas."
+  },
+  {
+    "id": "asceta_espiritista",
+    "nombre": "Asceta Espiritista",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Cryo"
+    ],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Pyro en área para romper los 4 Reflejos Radiantes con escudo Cryo",
+      "Opcional: Ataque Cargado especial de Citlalí u Ororon para paralizar los clones al instante"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Crepitar"
+    ],
+    "consejo_tactico": "Posee 70% de RES Cryo y se oculta entre 4 clones con escudo Cryo; derrite rápidamente los cuatro reflejos con Pyro en área (o paralízalos con el escaneo de Citlalí/Ororon) para exponer el cuerpo real."
+  },
+  {
+    "id": "magmadragon_candente",
+    "nombre": "Magmadragón Candente",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación Pyro continua (Quemadura o Sobrecarga) para llenar dos veces su barra de calor hasta Quemadura Extrema",
+      "Evitar estrictamente Hydro y Cryo porque enfrían y reinician la barra"
+    ],
+    "arquetipos_recomendados": [
+      "Quemadura",
+      "Sobrecarga",
+      "Aceleración / Intensificación / Propagación",
+      "Torbellino"
+    ],
+    "consejo_tactico": "Aunque resiste Pyro, debes saturarlo de Pyro (idealmente Quemadura o Sobrecarga) dos veces sin usar Hydro ni Cryo para llevarlo a Quemadura Extrema y desplomar todas sus resistencias salvo Pyro."
+  },
+  {
+    "id": "automata_fuentenigma_control",
+    "nombre": "Autómata Fuentenigma - Máquina de control",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Dendro",
+      "Anemo",
+      "Geo",
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación Cryo constante y frecuente para vaciar su barra de Ímpetu Torrencial y anular su 210% RES",
+      "Evitar equipos sin Cryo"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Derretido"
+    ],
+    "consejo_tactico": "En Modo Purga alcanza 210% RES a todo (270% en dificultades extremas); aplica Cryo de forma ininterrumpida para vaciar el Ímpetu Torrencial, desactivar sus rayos y bajar su RES Cryo a -40%."
+  },
+  {
+    "id": "punopato",
+    "nombre": "Puñopato",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Electro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Reacción Electrocargado o Electrocargado Lunar (y ataques Electro) para derribar los 5 dispositivos estampadores",
+      "Evitar depender solo de daño Hydro contra los dispositivos (90% RES Hydro)"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado Lunar",
+      "Electrocargado",
+      "Superconductor Estelar",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "En modo Pato Aniquilador eleva su RES al 210% e invoca 5 dispositivos con 90% RES Hydro pero solo 10% RES Electro; golpéalos con Electrocargado o Electrocargado Lunar para que se estrellen contra el jefe y rompan su escudo."
+  },
+  {
+    "id": "selenimariposa_radiante",
+    "nombre": "Selenimariposa Radiante",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Dendro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Healer grupal obligatorio para restaurar el 100% de Vida y purgar la Crisálida Radiante (-100% Prob. CRIT, -40% curación recibida)"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Electrocargado Lunar",
+      "Superconductor Estelar",
+      "Torbellino Estelar"
+    ],
+    "consejo_tactico": "Resiste 70% de daño Pyro y Dendro y aplica Crisálida Radiante (-100% Prob. CRIT y drenaje de Vida); cura a tu equipo al 100% de inmediato para purgar el estado y ganar +15% Prob. CRIT y +50% daño."
+  },
+  {
+    "id": "senor_nochescarcha",
+    "nombre": "Señor Nochescarcha",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Velo Oscuro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Dendro",
+      "Electro",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones Lunares (6x progreso) para romper Velo Oscuro y dejarlo sin elemento",
+      "Sin Reacciones Lunares, usar doble elemento ofensivo para evitar inmunidad al DPS principal"
+    ],
+    "arquetipos_recomendados": [
+      "Florecimiento Lunar",
+      "Electrocargado Lunar",
+      "Cristalización Lunar",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "En estado Velo Oscuro obtiene 130% RES y al salir se vuelve 100% inmune al elemento que más daño le hizo; rompe el velo con Reacciones Lunares para forzarlo a un estado sin inmunidades elementales."
+  },
+  {
+    "id": "todoterreno_superpesado",
+    "nombre": "Todoterreno Superpesado - Fortaleza mecánica",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro",
+      "Anemo",
+      "Geo",
+      "Físico"
+    ],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación Pyro intensa para sobrecalentar la máquina y reducir su 150% RES base",
+      "Romper su escudo Cryo de refrigeración antes de que se enfríe"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Derretido"
+    ],
+    "consejo_tactico": "En el Abismo inicia con 150% de RES general; satúralo de Pyro para sobrecalentarlo (50% RES) y rompe su escudo Cryo de enfriamiento para paralizarlo con -20% RES."
+  },
+  {
+    "id": "susurrador_pesadillas",
+    "nombre": "Susurrador de Pesadillas de las Profundidades Insondables",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Abismo"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Dendro",
+      "Electro",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones Lunares (300% eficacia contra el Escudo Oscuro Profundo)",
+      "Control de masas o daño en área para eliminar a los Pescadores invocados (-25% escudo cada uno)"
+    ],
+    "arquetipos_recomendados": [
+      "Florecimiento Lunar",
+      "Electrocargado Lunar",
+      "Cristalización Lunar",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Su escudo abisal ignora daño físico y recibe daño triplicado de Reacciones Lunares; agrupa y derrota a los Pescadores invocados para drenar el escudo rápido e interrumpir su explosión."
+  },
+  {
+    "id": "selenogeco_radiante",
+    "nombre": "Selenogeco Radiante",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Geo"
+    ],
+    "escudos_elementales": [
+      "Geo"
+    ],
+    "elementos_contador": [
+      "Geo",
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Personajes Geo o Mandobles para destruir su barrera de 9 capas y el Ancla de Piedra Lunar",
+      "Healer grupal obligatorio para curar al 100% y eliminar Crisálida Radiante (+60% RES Geo extra)"
+    ],
+    "arquetipos_recomendados": [
+      "Cristalización Lunar",
+      "Cristalización",
+      "Sobrecarga",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Rompe las 9 capas de su Ancla de Piedra Lunar con ataques Geo o mandobles para derribarlo y luego cura al equipo al 100% para purgar la Crisálida Radiante y eliminar su RES Geo adicional."
+  },
+  {
+    "id": "vigilante_celestecaido",
+    "nombre": "Vigilante Celestecaído",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Equipo con al menos 2 elementos ofensivos distintos para destruir las 2 Estrellas Elementales (inmunes a su propio elemento)",
+      "Golpear durante el monitoreo para evitar Estrellas Inertes con +70%/140% RES"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Registra los elementos usados en su fase de monitoreo e invoca dos Estrellas Elementales inmunes a dichos elementos; aporta un segundo elemento ofensivo para destruirlas en 20 s y aturdirlo."
+  },
+  {
+    "id": "creacion_derivada_inmortal",
+    "nombre": "Creación Derivada Inmortal",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Cryo",
+      "Electro",
+      "Anemo",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones de Destello Estelar para bloquear totalmente su curación y retroceder 2 capas de escudo",
+      "Escudero o esquiva limpia en estado Refulgevida para evitar que se cure al golpearte"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Congelación",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Tiene 50% RES Pyro y en estado Refulgevida crea un escudo de 9 segmentos curándose con cada golpe; aplica reacciones de Destello Estelar para anular por completo su regeneración de vida."
+  },
+  {
+    "id": "leon_quimerico_alado",
+    "nombre": "León Quimérico Alado",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Electro",
+      "Anemo"
+    ],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Cryo",
+      "Pyro",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones de Destello Estelar para quebrar su escudo Clamatruenos y cancelar su carga Alentavientos",
+      "Ataques PHEC para destruir los 5 orbes Anemo si no llevas Destello Estelar"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Derretido",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Posee 50% RES Electro y Anemo; rompe su escudo Electro inicial con Cryo, Pyro, Dendro o Destello Estelar y usa Destello Estelar (o destruye los 5 orbes) en fase Alentavientos para aturdirlo 16 segundos."
+  },
+  {
+    "id": "espadachina_protectora_surcanieves",
+    "nombre": "Espadachina Protectora Surcanieves",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Cryo"
+    ],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Pyro rápido o reacciones de Destello Estelar para destruir su Ataúd de Hielo en menos de 16 segundos"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Sobrecarga",
+      "Vaporización"
+    ],
+    "consejo_tactico": "En su fase de Ataúd de Hielo se protege con una barrera Cryo que la cura un 20% si sobrevive 16 s; usa Pyro o Destello Estelar para convertir y quebrar la barrera, infligiéndole 20% de daño verdadero y -50% RES."
+  },
+  {
+    "id": "anclamareas",
+    "nombre": "Anclamareas",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Hydro"
+    ],
+    "escudos_elementales": [
+      "Hydro"
+    ],
+    "elementos_contador": [
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Daño Electro y reacciones de Superconductor Estelar para drenar su Audacia y amplificar el daño de retroceso al romper el escudo"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Cuando llena su Audacia obtiene un escudo masivo con 130% RES Hydro y 70% al resto salvo Electro (10%); golpéalo constantemente con Electro y Superconductor Estelar para drenar su Audacia y devolverle daño masivo."
+  },
+  {
+    "id": "equinodermo_quimerico_marino",
+    "nombre": "Equinodermo Quimérico Marino",
+    "categoria": "Jefe de Mundo",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro",
+      "Anemo",
+      "Geo",
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo",
+      "Electro",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Alta frecuencia de impactos (preferiblemente Cryo y Destello Estelar) para llenar su furia dos veces y voltear su caparazón",
+      "Escudero o resistencia a la interrupción durante su giro enfurecido"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Congelación",
+      "Derretido"
+    ],
+    "consejo_tactico": "Su duro caparazón eleva fuertemente sus resistencias mientras permanece en guardia; acumula impactos frecuentes (especialmente Cryo y reacciones de Destello Estelar) para llenar su furia dos veces, voltearlo y explotar su estado enfurecido."
+  },
+  {
+    "id": "bardo_abismo_truenopurpura",
+    "nombre": "Bardo del Abismo - Trueno púrpura",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación rápida de Dendro, Cryo o Pyro para su escudo Electro final",
+      "Esquivar sus rayos que drenan Energía Elemental"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Quemadura",
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Al 20% de vida activa un grueso escudo Electro; sus proyectiles roban energía al impactar, por lo que conviene agruparlos y derretir el escudo con Pyro, Cryo o Dendro de alta frecuencia."
+  },
+  {
+    "id": "bardo_abismo_llamasabismales",
+    "nombre": "Bardo del Abismo - Llamas abismales",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicador Hydro rápido para su escudo Pyro y el Horno de Llamas Oscuras",
+      "Healer grupal si explota su marca de fuego que atraviesa escudos"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado",
+      "Congelación",
+      "Vaporización",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "En fase de escudo invoca un Horno de Llamas Oscuras; destruye ese horno inmediatamente con Hydro para arrancar una gran porción de su escudo Pyro y evitar daño en todo el equipo."
+  },
+  {
+    "id": "emisario_abismo_rapidosmalignos",
+    "nombre": "Emisario del Abismo - Rápidos malignos",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Hydro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Electro",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación intensa de Dendro o Cryo para destruir su escudo Hydro",
+      "Esquivar cortes que aumentan el TdE de las habilidades"
+    ],
+    "arquetipos_recomendados": [
+      "Florecimiento",
+      "Sobreflorecimiento",
+      "Congelación",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "consejo_tactico": "Dendro (2x) y Cryo (que además lo congela e inmoviliza) son las herramientas óptimas contra su escudo Hydro; evita sus cuchillas giratorias porque prolongan el tiempo de espera de tus habilidades."
+  },
+  {
+    "id": "emisario_abismo_heladasombria",
+    "nombre": "Emisario del Abismo - Helada sombría",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Anemo",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación Pyro de alta frecuencia (Xiangling, Bennett, Mavuika, Durin) para su denso escudo Cryo",
+      "Gestión de Aguante ante sus ataques que drenan estamina"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Crepitar"
+    ],
+    "consejo_tactico": "Es vulnerable sobre todo a Pyro (2x frente a Cryo); lleva aplicación Pyro constante (o Torbellino Pyro con Anemo) y vigila tu barra de Aguante para no quedar atrapado en sus ataques helados."
+  },
+  {
+    "id": "mago_abismo_pyro",
+    "nombre": "Mago del Abismo Pyro",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Hydro o Torbellino elemental para romper su escudo Pyro y aturdirlo"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Electrocargado",
+      "Congelación",
+      "Torbellino"
+    ],
+    "consejo_tactico": "Rompe su barrera Pyro en pocos golpes con Hydro (o propagando Hydro/Cryo mediante Torbellino Anemo) y remátalo antes de que baile para regenerar el escudo."
+  },
+  {
+    "id": "mago_abismo_hydro",
+    "nombre": "Mago del Abismo Hydro",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Hydro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Dendro o Cryo para romper rápidamente su escudo Hydro y esquivar sus burbujas paralizantes"
+    ],
+    "arquetipos_recomendados": [
+      "Sobreflorecimiento",
+      "Congelación",
+      "Aceleración / Intensificación / Propagación",
+      "Florecimiento"
+    ],
+    "consejo_tactico": "Usa Dendro o Cryo para pulverizar su escudo Hydro de inmediato y evita sus burbujas de agua que inmovilizan al personaje activo."
+  },
+  {
+    "id": "mago_abismo_cryo",
+    "nombre": "Mago del Abismo Cryo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Pyro para romper su escudo Cryo en 2–3 aplicaciones"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Derretido"
+    ],
+    "consejo_tactico": "Un par de aplicaciones Pyro (o Torbellino Pyro) quiebran su escudo Cryo al instante e interrumpen su lluvia de carámbanos."
+  },
+  {
+    "id": "mago_abismo_electro",
+    "nombre": "Mago del Abismo Electro",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Dendro",
+      "Cryo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Dendro, Cryo o Pyro para romper su escudo Electro"
+    ],
+    "arquetipos_recomendados": [
+      "Derretido",
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Aplica Pyro, Cryo o Dendro de forma continua para desactivar su escudo Electro y alejarte de los anillos eléctricos que genera al regenerarse."
+  },
+  {
+    "id": "soldado_fatui_electromartillador",
+    "nombre": "Soldado Fatui - Electromartillador de Vanguardia",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Cryo",
+      "Pyro",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Cryo altamente recomendado para quebrar su armadura Electro (los Soldados Fatui tienen debilidad estricta 1:1)"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Superconductor Estelar",
+      "Derretido",
+      "Torbellino Estelar"
+    ],
+    "consejo_tactico": "Su armadura elemental eleva drásticamente sus resistencias y se destruye casi instantáneamente con Cryo; derrótalo antes de que la active o aplica Cryo de inmediato."
+  },
+  {
+    "id": "soldado_fatui_guardia_cryo",
+    "nombre": "Soldado Fatui - Guardia con Cañón Cryo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Pyro para quebrar su armadura Cryo en pocos impactos"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Quemadura",
+      "Derretido"
+    ],
+    "consejo_tactico": "Rompe su armadura elemental con Pyro al instante para aturdirlo y cancelar su chorro continuo de escarcha."
+  },
+  {
+    "id": "soldado_fatui_guerrillero_pyro",
+    "nombre": "Soldado Fatui - Guerrillero con Cañón Pyro",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Pyro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Hydro para romper su armadura Pyro y cancelar sus ráfagas de rifle"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Electrocargado",
+      "Congelación",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Aplica Hydro para desarmar su armadura Pyro de golpe y aprovecha el aturdimiento antes de que retroceda disparando."
+  },
+  {
+    "id": "soldado_fatui_guardia_hydro",
+    "nombre": "Soldado Fatui - Guardia con Cañón Hydro",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Hydro"
+    ],
+    "elementos_contador": [
+      "Electro",
+      "Dendro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Electro (debilidad específica Fatui) y prioridad de objetivo para evitar que cure a sus aliados"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado",
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Elimínalo primero en grupos Fatui porque cura a todo su escuadrón; a diferencia de los Magos del Abismo, su armadura Hydro cae mucho más rápido con Electro."
+  },
+  {
+    "id": "soldado_fatui_senescal_cryo",
+    "nombre": "Soldado Fatui - Senescal Cryo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Cryo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Hydro",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Healer capaz de limpiar el Pacto Vital aplicado por sus ejecuciones",
+      "Control de masas o interrupción pesada"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Sobreflorecimiento",
+      "Electrocargado Lunar"
+    ],
+    "consejo_tactico": "Posee 50% RES Cryo y aplica Pacto Vital con daño continuo si acierta sus embestidas; cura rápidamente el Pacto Vital o inmovilízala con control de masas."
+  },
+  {
+    "id": "soldado_fatui_senescal_anemo",
+    "nombre": "Soldado Fatui - Senescal Anemo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Anemo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Healer para purgar el Pacto Vital",
+      "Evitar equipos dependientes de daño Anemo puro"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Superconductor Estelar",
+      "Congelación",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Tiene 50% RES Anemo e inflige Pacto Vital que multiplica el daño de sus ejecuciones; mantén un healer activo o esquiva sus acometidas rápidas."
+  },
+  {
+    "id": "doncella_del_espejo",
+    "nombre": "Soldado Fatui - Doncella del Espejo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Hydro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo",
+      "Dendro",
+      "Electro",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Control de masas o Congelación antes de que te aplique Refracción y gane inmunidad al empuje"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Aceleración / Intensificación / Propagación",
+      "Derretido",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Cuenta con 50% RES Hydro; esquiva su ataque de rueda de agua porque la marca Refracción la vuelve inmune a la agrupación Anemo, aunque sigue pudiendo congelarse."
+  },
+  {
+    "id": "oprichnik_comando_filoigneo",
+    "nombre": "Opríchnik Fatui - Comando filoígneo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Cryo",
+      "Dendro",
+      "Anemo",
+      "Geo",
+      "Físico"
+    ],
+    "escudos_elementales": [
+      "Electro"
+    ],
+    "elementos_contador": [
+      "Electro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Electrocargado o Electrocargado Lunar (600% y 200% eficacia respectivamente) para frenar la autorreparación de su escudo de 3 capas",
+      "Escudero o esquiva ante su remate eléctrico"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado Lunar",
+      "Electrocargado",
+      "Sobrecarga",
+      "Congelación"
+    ],
+    "consejo_tactico": "En variantes de élite y Abismo despliega un escudo triple autorreparable con +60% RES a todo salvo Electro; usa Electrocargado o Electrocargado Lunar para pausar su regeneración y romper las 3 capas."
+  },
+  {
+    "id": "caballero_serpiente_negra_aire",
+    "nombre": "Caballero Serpiente Negra - Aire Afilado",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Anemo"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Healer en lugar de Escudero (golpear un escudo del jugador activa bufos defensivos/curativos en los Caballeros)"
+    ],
+    "arquetipos_recomendados": [
+      "Congelación",
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Torbellino Estelar"
+    ],
+    "consejo_tactico": "Si golpea a un personaje protegido por un escudo sacrifica vida propia para otorgar escudos o curación a su escuadrón; sustituye escuderos por healers y agrúpalos o congélalos."
+  },
+  {
+    "id": "bestia_sacrosea_escorpion",
+    "nombre": "Escorpión Sacróseo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Electro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Electro",
+      "Pyro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Destruir su Bloque de Energía Fagocítica con Electro (1 golpe) o 6 golpes elementales para aturdirlo y quitarle 15% de Vida",
+      "Healer o Escudero fuerte por su daño agresivo"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobreflorecimiento",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Tiene 70% RES Electro y 40% al resto en forma fagocítica; destruye el cristal energético que suelta y golpéalo de inmediato para aturdirlo y reducir sus resistencias."
+  },
+  {
+    "id": "bestia_sacrosea_corniodrilo",
+    "nombre": "Corniodrilo Sacróseo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Hydro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Hydro",
+      "Dendro",
+      "Electro",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Destruir el Bloque de Energía Fagocítica con Hydro (1 golpe) o 6 ataques elementales",
+      "Evitar Bennett si sus golpes Hydro te vaporizan al instante"
+    ],
+    "arquetipos_recomendados": [
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento",
+      "Superconductor Estelar",
+      "Quemadura"
+    ],
+    "consejo_tactico": "Posee 70% RES Hydro y ataques rodantes muy letales (especialmente si Bennett aplica Pyro sobre ti); rompe su bloque fagocítico y contraataca para paralizarlo 10 s."
+  },
+  {
+    "id": "bestia_sacrosea_buitre",
+    "nombre": "Buitre Escarlata Sacróseo",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Destruir el Bloque de Energía Fagocítica con Pyro (1 golpe) o 6 ataques elementales",
+      "Escudero o resistencia a la interrupción"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado",
+      "Electrocargado Lunar",
+      "Congelación",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Cuenta con 70% RES Pyro y embestidas aéreas continuas; quiebra su bloque energético con Pyro o 6 golpes elementales y golpéalo para provocarle una gran pérdida de vida."
+  },
+  {
+    "id": "bestia_sacrosea_colmibestia",
+    "nombre": "Colmibestia Sacrósea",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Dendro"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Dendro",
+      "Pyro",
+      "Electro",
+      "Cryo"
+    ],
+    "requisitos_mecanicos": [
+      "Destruir el Bloque de Energía Fagocítica con Dendro (1 golpe) o 6 golpes elementales",
+      "Healer o Escudero resistente"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Superconductor Estelar",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Resiste 70% Dendro y encadena zarpazos de alto empuje; aprovecha la destrucción de su bloque energético para aturdirla y bajar sus resistencias."
+  },
+  {
+    "id": "golem_pretoriano",
+    "nombre": "Gólem Pretoriano",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Geo"
+    ],
+    "elementos_contador": [
+      "Geo",
+      "Pyro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Mandoble, ataques Geo, Ataques Descendentes o Sobrecarga para romper su escudo Geo"
+    ],
+    "arquetipos_recomendados": [
+      "Sobrecarga",
+      "Cristalización",
+      "Cristalización Lunar",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Su armadura Geo reduce drásticamente el daño recibido; quiébrala con personajes Geo, mandobles, descendentes o explosiones de Sobrecarga para inmovilizarlo y derribar sus defensas."
+  },
+  {
+    "id": "mecaespecialista_aniquiladora",
+    "nombre": "Mecaespecialista Aniquiladora",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Energía Pneuma / Ousía opuesta a su alineación para desactivar sus ataques elementales y aturdirla"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobreflorecimiento",
+      "Congelación",
+      "Electrocargado"
+    ],
+    "consejo_tactico": "Golpéala con energía Arjé contraria (Pneuma contra Ousía o viceversa) para provocar una reacción de aniquilación que apaga sus proyectiles elementales y la deja expuesta."
+  },
+  {
+    "id": "manifestacion_wayob",
+    "nombre": "Manifestación Wayob",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro",
+      "Geo"
+    ],
+    "escudos_elementales": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro",
+      "Geo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Dendro",
+      "Cryo",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Daño directo rápido (preferiblemente sin depender de Definitiva inicial porque drena toda la Energía Elemental del equipo en su arena)",
+      "Bendición Noctámbula (bono de daño dentro de la arena) para romper la barra blanca antes de que se convierta en escudo elemental"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Sobrecarga",
+      "Derretido",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Al iniciar la Prueba Noctámbula vacía la Energía Elemental de todo el equipo y levanta un escudo blanco; usa habilidades elementales o personajes de Natlan para romperlo en 13 s antes de que se transforme en un escudo elemental denso."
+  },
+  {
+    "id": "licopodio_abismatico",
+    "nombre": "Licopodio Abismático",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Abismo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Electro",
+      "Hydro"
+    ],
+    "requisitos_mecanicos": [
+      "Bendición Noctámbula (3x progreso) o reacciones de alta frecuencia (Quemadura, Sobreflorecimiento) para destruir su Protección Vacua"
+    ],
+    "arquetipos_recomendados": [
+      "Quemadura",
+      "Sobreflorecimiento",
+      "Sobrecarga",
+      "Electrocargado"
+    ],
+    "consejo_tactico": "Imita ataques de otros enemigos y se protege con Protección Vacua que exige múltiples golpes elementales rápidos; los ataques de Bendición Noctámbula triplican el desgaste de su escudo."
+  },
+  {
+    "id": "automata_fuentenigma_rastreador",
+    "nombre": "Autómata Fuentenigma - Rastreador",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro",
+      "Anemo",
+      "Geo",
+      "Físico"
+    ],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Bendición Noctámbula para llenar Contramedidas Combativas y forzar su rayo vulnerable con reducción de RES"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobrecarga",
+      "Cristalización"
+    ],
+    "consejo_tactico": "Presenta resistencias elevadas hasta activar sus Contramedidas Combativas mediante Bendición Noctámbula; al entrar en ese estado baja sus resistencias y se expone a daño masivo."
+  },
+  {
+    "id": "surcamagma_devoratierra",
+    "nombre": "Surcamagma Devoratierra",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [
+      "Pyro"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Dendro",
+      "Electro"
+    ],
+    "requisitos_mecanicos": [
+      "Aplicación Pyro continua (Quemadura o Sobrecarga) para llenar su barra de calor y hacer que estalle por sí mismo",
+      "Evitar DPS exclusivamente Pyro por su inmunidad al daño Pyro"
+    ],
+    "arquetipos_recomendados": [
+      "Quemadura",
+      "Sobrecarga",
+      "Aceleración / Intensificación / Propagación",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Es 100% inmune al daño Pyro pero paradójicamente debes aplicarle Pyro (idealmente Quemadura) para sobrecalentar su medidor circular y provocar que explote automáticamente."
+  },
+  {
+    "id": "cazador_de_los_paramos",
+    "nombre": "Cazador de los Páramos",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Hydro",
+      "Dendro",
+      "Electro",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Presagio Lunar: Resplandor Ascendente (2 personajes de Nod Krai) para inducir Pesar Pálido y reducir su Vida Máx. definitivamente"
+    ],
+    "arquetipos_recomendados": [
+      "Electrocargado Lunar",
+      "Florecimiento Lunar",
+      "Cristalización Lunar",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Pertenece a la Cacería Salvaje y se regenera si solo vacías su vida normal; usa habilidades fortalecidas con Presagio Lunar: Resplandor Ascendente para provocar Pesar Pálido y reducir su barra de Vida Máx. hasta cero."
+  },
+  {
+    "id": "sucesor_nochescarcha",
+    "nombre": "Sucesor Nochescarcha",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Velo Oscuro"
+    ],
+    "elementos_contador": [
+      "Hydro",
+      "Dendro",
+      "Electro",
+      "Geo"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones Lunares para disipar el Velo Oscuro independientemente de su variante elemental",
+      "Evitar DPS del mismo elemento que la variante concreta del Sucesor"
+    ],
+    "arquetipos_recomendados": [
+      "Florecimiento Lunar",
+      "Electrocargado Lunar",
+      "Cristalización Lunar",
+      "Sobreflorecimiento"
+    ],
+    "consejo_tactico": "Entra en Velo Oscuro aumentando drásticamente su poder; irrádialo de luz mediante Reacciones Lunares para sacarlo de ese estado con rapidez y evitar su inmunidad elemental inherente."
+  },
+  {
+    "id": "guardian_de_dominio",
+    "nombre": "Guardián de Dominio",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Pyro",
+      "Hydro",
+      "Electro",
+      "Cryo",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Equipo con doble elemento ofensivo para contrarrestar su +70% RES al elemento registrado tras 3 impactos en estado Ojo de la Necedad"
+    ],
+    "arquetipos_recomendados": [
+      "Vaporización",
+      "Derretido",
+      "Sobreflorecimiento",
+      "Superconductor Estelar"
+    ],
+    "consejo_tactico": "Al recibir 3 golpes de un mismo elemento en su estado Ojo de la Necedad adopta esa forma y gana +70% RES a dicho elemento; alterna con un segundo elemento o aprovecha su nueva aura innata para reaccionar."
+  },
+  {
+    "id": "pionera_fuentenigma_observacion",
+    "nombre": "Pionera Fuentenigma de Matrices de Observación Navegadora",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Cryo",
+      "Electro",
+      "Dendro"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones de Destello Estelar o aplicación Cryo/Dendro rápida para neutralizar sus ataques Hydro de largo alcance"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Sobreflorecimiento",
+      "Aceleración / Intensificación / Propagación"
+    ],
+    "consejo_tactico": "Autómata de élite de la Luna Escarchada con afinidad Hydro; castígalo con reacciones Cryo/Electro de Destello Estelar o Dendro para interrumpir su barrido orbital."
+  },
+  {
+    "id": "reflejo_congelado",
+    "nombre": "Reflejo Congelado",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [
+      "Cryo"
+    ],
+    "resistencias_altas": [],
+    "escudos_elementales": [],
+    "elementos_contador": [
+      "Electro",
+      "Anemo",
+      "Pyro"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones de Destello Estelar (Superconductor Estelar o Torbellino Estelar) para eliminar su inmunidad al Daño Cryo y su aura Cryo innata",
+      "Alternativamente, DPS Pyro para Derretido directo"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Derretido",
+      "Sobrecarga"
+    ],
+    "consejo_tactico": "Inicia siendo inmune a Cryo y afectado por Cryo; sin embargo, basta con aplicarle una reacción de Destello Estelar para eliminar por completo su inmunidad Cryo y habilitar a tus carries de Snezhnaya."
+  },
+  {
+    "id": "centinela_glacial",
+    "nombre": "Centinela Glacial",
+    "categoria": "Enemigo de Abismo / Élite",
+    "inmunidades": [],
+    "resistencias_altas": [],
+    "escudos_elementales": [
+      "Cryo"
+    ],
+    "elementos_contador": [
+      "Pyro",
+      "Electro",
+      "Anemo"
+    ],
+    "requisitos_mecanicos": [
+      "Reacciones de Destello Estelar para interferir en su estado fortalecido de nieve",
+      "Pyro para destruir sus defensas Cryo rápidamente"
+    ],
+    "arquetipos_recomendados": [
+      "Superconductor Estelar",
+      "Torbellino Estelar",
+      "Sobrecarga",
+      "Vaporización"
+    ],
+    "consejo_tactico": "Ser feérico snegovik con afinidad Cryo que combate cuerpo a cuerpo; interrumpe su estado de fortalecimiento mediante reacciones de Destello Estelar o derrite sus defensas con Pyro."
+  }
+]
